@@ -304,3 +304,11 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
   .hg-collage__item--1 figcaption{bottom:1.4rem;font-size:.9rem}
 }
 .hg-hero__badge{transition:opacity .6s}.hg-hero:has(.hg-hero__slide--collage.is-active) .hg-hero__badge{opacity:0;pointer-events:none}
+/* collage v2 geometry */
+.hg-collage__item--1{left:17%;top:6%;width:62%;height:auto;aspect-ratio:.92;border-radius:999px 999px 2.4rem 2.4rem}
+.hg-collage__item--1 img{object-position:50% 55%}
+.hg-collage__item--2{left:0;top:auto;bottom:2%;width:34%;aspect-ratio:1;border-radius:50%}
+.hg-collage__item--3{right:2%;top:0;width:30%;aspect-ratio:1;border-radius:50%}
+.hg-collage__item--2 img,.hg-collage__item--3 img{object-position:50% 55%;transform:scale(1.35)}
+.hg-hero__slide.is-active .hg-collage__item--2 img,.hg-hero__slide.is-active .hg-collage__item--3 img{transform:scale(1.25)}
+.hg-collage__price{right:4%;bottom:0}
