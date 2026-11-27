@@ -52,9 +52,9 @@
 .hg-hero__dot.is-active span{animation:hgProgress var(--hg-speed,6s) linear forwards}
 .hg-hero__dot.is-done span{transform:scaleX(1)}
 @keyframes hgProgress{to{transform:scaleX(1)}}
-.hg-hero__arrow{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:5.2rem;height:5.2rem;border-radius:50%;border:1px solid rgba(43,29,26,.2);background:rgba(255,255,255,.55);backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;transition:all .35s var(--hg-ease);color:var(--hg-ink)}
+.hg-hero__arrow{position:absolute;z-index:3;bottom:2.2rem;width:5.2rem;height:5.2rem;border-radius:50%;border:1px solid rgba(43,29,26,.2);background:rgba(255,255,255,.55);backdrop-filter:blur(8px);display:grid;place-items:center;cursor:pointer;transition:all .35s var(--hg-ease);color:var(--hg-ink)}
 .hg-hero__arrow:hover{background:var(--hg-wine);color:#fff;border-color:var(--hg-wine)}
-.hg-hero__arrow--prev{left:2.4rem}.hg-hero__arrow--next{right:2.4rem}
+.hg-hero__arrow--prev{right:9rem}.hg-hero__arrow--next{right:3rem}
 .hg-hero__arrow svg{width:1.8rem;height:1.8rem}
 .hg-hero__badge{position:absolute;z-index:3;right:6%;top:12%;width:13rem;height:13rem;border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--hg-wine);font-family:var(--hg-serif);font-size:1.4rem;line-height:1.25;background:radial-gradient(circle at 30% 30%,#fff,var(--hg-champagne));box-shadow:0 20px 40px -20px rgba(90,30,43,.45);animation:hgFloat 5s ease-in-out infinite}
 .hg-hero__badge strong{display:block;font-size:2.6rem;font-style:italic}
