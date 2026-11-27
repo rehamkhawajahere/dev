@@ -17,7 +17,7 @@
         "a1": {
           "type": "announcement",
           "settings": {
-            "text": "\u2726 Free delivery on orders above Rs 1,199 \u2726",
+            "text": "✦ Free delivery on orders above Rs 1,199 ✦",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
             "link": ""
@@ -26,7 +26,7 @@
         "a2": {
           "type": "announcement",
           "settings": {
-            "text": "\u2726 Cash on Delivery all over Pakistan \u2726",
+            "text": "✦ Cash on Delivery all over Pakistan ✦",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
             "link": ""
@@ -35,7 +35,7 @@
         "a0": {
           "type": "announcement",
           "settings": {
-            "text": "\u2726 Bestseller: Crystal Bow Clutch \u2014 Shop now \u2726",
+            "text": "✦ Bestseller: Crystal Bow Clutch — Shop now ✦",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
             "link": "shopify://products/crystal-bow-clutch"
