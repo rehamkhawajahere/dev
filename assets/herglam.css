@@ -254,3 +254,15 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
   .hgl__shade{scroll-snap-align:center}
   .hgl__cod{grid-template-columns:1fr;padding:4rem 2.4rem;gap:3rem}
 }
+
+/* ---------------- BADGES ---------------- */
+.hg-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.6rem 1.3rem;border-radius:999px;font-size:1.05rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;line-height:1;white-space:nowrap}
+.hg-badge svg{width:1.2rem;height:1.2rem}
+.hg-badge--best{background:linear-gradient(120deg,#B8925A,#E6C88F,#B8925A);background-size:200% 100%;color:#2B1D1A;box-shadow:0 8px 18px -8px rgba(184,146,90,.8);animation:hgShine 3.5s linear infinite}
+.hg-badge--new{background:var(--hg-wine);color:#fff;box-shadow:0 8px 18px -8px rgba(90,30,43,.8)}
+.hg-badge__dot{width:.7rem;height:.7rem;border-radius:50%;background:#F3C98B;box-shadow:0 0 0 0 rgba(243,201,139,.7);animation:hgDot 1.8s ease-out infinite}
+@keyframes hgShine{to{background-position:-200% 0}}
+@keyframes hgDot{70%{box-shadow:0 0 0 7px rgba(243,201,139,0)}100%{box-shadow:0 0 0 0 rgba(243,201,139,0)}}
+.hg-badge--card{position:absolute;top:1.2rem;left:1.2rem;z-index:3}
+.hg-badge--pdp{margin-bottom:1.2rem}
+@media screen and (max-width:749px){.hg-badge--card{top:.8rem;left:.8rem;padding:.5rem 1rem;font-size:.9rem}}
