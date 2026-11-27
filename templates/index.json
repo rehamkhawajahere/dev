@@ -50,9 +50,24 @@
             "button2_label": "Handbags",
             "button2_link": "shopify://collections/handbags"
           }
+        },
+        "s0": {
+          "type": "slide",
+          "settings": {
+            "asset_desktop": "hero-bow-desktop.jpg",
+            "asset_mobile": "hero-bow-mobile.jpg",
+            "eyebrow": "New In \u00b7 Crystal Bow Clutch",
+            "heading": "Tied with a <em>sparkle</em>",
+            "text": "Shimmer clutch with a crystal bow and gold-tone bar \u2014 in Maroon, Black & Grey. Cash on Delivery all over Pakistan.",
+            "button_label": "Shop now",
+            "button_link": "shopify://products/crystal-bow-clutch",
+            "button2_label": "See all colours",
+            "button2_link": "shopify://products/crystal-bow-clutch"
+          }
         }
       },
       "block_order": [
+        "s0",
         "s1",
         "s2",
         "s3"
@@ -93,9 +108,16 @@
           "settings": {
             "text": "Follow us @herglam15"
           }
+        },
+        "t9": {
+          "type": "item",
+          "settings": {
+            "text": "New: Crystal Bow Clutch in Maroon, Black & Grey"
+          }
         }
       },
       "block_order": [
+        "t9",
         "t0",
         "t1",
         "t2",
@@ -175,33 +197,33 @@
     "spot": {
       "type": "hg-split",
       "settings": {
-        "product": "velvet-box-clutch",
-        "asset": "hg-feature-velvet.jpg",
-        "asset2": "hg-feature-black.jpg",
-        "tag": "Bestseller",
+        "product": "crystal-bow-clutch",
+        "asset": "hg-feature-bow.jpg",
+        "asset2": "hg-feature-bow-black.jpg",
+        "tag": "New In",
         "eyebrow": "The Spotlight",
-        "heading": "Velvet, <em>made for</em> the shaadi season",
-        "text": "Soft, rich velvet wrapped in a polished gold-tone frame and finished with a sparkling crystal clasp. Compact enough for your phone, lipstick and cash \u2014 elegant enough to steal the show.",
-        "button_label": "Shop the clutch",
+        "heading": "The <em>Crystal Bow</em> Clutch",
+        "text": "A shimmering envelope clutch finished with a sparkling crystal bow and a polished gold-tone bar. Elegant enough for shaadi nights, simple enough for every dawat.",
+        "button_label": "Order now \u2014 COD",
         "reverse": false
       },
       "blocks": {
         "b1": {
           "type": "point",
           "settings": {
-            "text": "Premium velvet in 4 jewel tones"
+            "text": "Crystal-studded bow detail"
           }
         },
         "b2": {
           "type": "point",
           "settings": {
-            "text": "Gold-tone frame & crystal clasp"
+            "text": "Available in Maroon, Black & Grey"
           }
         },
         "b3": {
           "type": "point",
           "settings": {
-            "text": "Fits phone, cash & essentials"
+            "text": "Fits phone, cash, cards & lipstick"
           }
         }
       },
@@ -300,9 +322,9 @@
   "order": [
     "hero",
     "ticker",
+    "spot",
     "cats",
     "new",
-    "spot",
     "clutch",
     "promise",
     "insta"

@@ -100,10 +100,82 @@
         "padding_top": 36,
         "padding_bottom": 28
       }
+    },
+    "landing": {
+      "type": "hg-landing",
+      "blocks": {
+        "l1": {
+          "type": "love",
+          "settings": {
+            "title": "Crystal bow detail",
+            "text": "A sparkling crystal-studded bow that catches the light at every angle."
+          }
+        },
+        "l2": {
+          "type": "love",
+          "settings": {
+            "title": "Polished gold bar",
+            "text": "A sleek gold-tone bar that makes it look far more expensive than it is."
+          }
+        },
+        "l3": {
+          "type": "love",
+          "settings": {
+            "title": "Fits your essentials",
+            "text": "Phone, cash, cards and lipstick \u2014 everything you need for the night."
+          }
+        },
+        "l4": {
+          "type": "love",
+          "settings": {
+            "title": "Every occasion",
+            "text": "Shaadi, mehndi, Eid dawat or a dinner out \u2014 it goes with everything."
+          }
+        },
+        "f1": {
+          "type": "faq",
+          "settings": {
+            "q": "Do you offer Cash on Delivery?",
+            "a": "Yes! Cash on Delivery is available all over Pakistan. You pay the rider when your clutch arrives."
+          }
+        },
+        "f2": {
+          "type": "faq",
+          "settings": {
+            "q": "How much is delivery?",
+            "a": "Delivery is FREE on orders of Rs 1,200 and above. Otherwise a flat Rs 250 applies."
+          }
+        },
+        "f3": {
+          "type": "faq",
+          "settings": {
+            "q": "How long does delivery take?",
+            "a": "Usually 3\u20135 working days after we confirm your order."
+          }
+        },
+        "f4": {
+          "type": "faq",
+          "settings": {
+            "q": "What if it arrives damaged?",
+            "a": "Message us within 48 hours of delivery with photos or an unboxing video and we will arrange an exchange."
+          }
+        }
+      },
+      "block_order": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ]
     }
   },
   "order": [
     "main",
+    "landing",
     "disclosures",
     "related-products"
   ]

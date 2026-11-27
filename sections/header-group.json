@@ -31,9 +31,19 @@
             "color_scheme": "scheme-4",
             "link": ""
           }
+        },
+        "a0": {
+          "type": "announcement",
+          "settings": {
+            "text": "\u2726 New: Crystal Bow Clutch \u2014 Shop now \u2726",
+            "text_alignment": "center",
+            "color_scheme": "scheme-4",
+            "link": "shopify://products/crystal-bow-clutch"
+          }
         }
       },
       "block_order": [
+        "a0",
         "a1",
         "a2"
       ]

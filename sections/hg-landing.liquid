@@ -1,0 +1,108 @@
+{%- if product.tags contains 'featured' -%}
+{%- assign wa = settings.hg_whatsapp | remove: '+' | remove: ' ' | remove: '-' -%}
+<section class="hgl">
+  <div class="hgl__wrap">
+
+    <div class="hg-head hg-reveal">
+      <span class="hg-eyebrow">Why you'll love it</span>
+      <h2 class="hg-title">Small clutch, <em>big</em> statement</h2>
+    </div>
+    <div class="hgl__love">
+      {%- for b in section.blocks -%}{%- if b.type == 'love' -%}
+        <div class="hgl__love-item hg-reveal" style="transition-delay:{{ forloop.index0 | times: 90 }}ms" {{ b.shopify_attributes }}>
+          <span class="hgl__num">0{{ forloop.index }}</span>
+          <h3>{{ b.settings.title }}</h3>
+          <p>{{ b.settings.text }}</p>
+        </div>
+      {%- endif -%}{%- endfor -%}
+    </div>
+
+    {%- if product.variants.size > 1 -%}
+    <div class="hg-head hg-reveal" style="margin-top:9rem">
+      <span class="hg-eyebrow">Pick your shade</span>
+      <h2 class="hg-title">One clutch, <em>{{ product.variants.size }}</em> moods</h2>
+    </div>
+    <div class="hgl__shades">
+      {%- for v in product.variants -%}
+        <a class="hgl__shade hg-reveal" style="transition-delay:{{ forloop.index0 | times: 120 }}ms" href="{{ v.url }}#MainProduct-{{ product.id }}" data-variant="{{ v.id }}">
+          <div class="hgl__shade-img">{%- if v.featured_image -%}{{ v.featured_image | image_url: width: 900 | image_tag: loading: 'lazy', alt: v.title }}{%- endif -%}</div>
+          <div class="hgl__shade-meta"><h3>{{ v.title }}</h3><span>{{ v.price | money_without_trailing_zeros }}</span></div>
+          <span class="hgl__shade-cta">Choose {{ v.title }} →</span>
+        </a>
+      {%- endfor -%}
+    </div>
+    {%- endif -%}
+
+    <div class="hgl__cod hg-reveal">
+      <div class="hgl__cod-head">
+        <span class="hg-eyebrow">Cash on Delivery</span>
+        <h2 class="hg-title">Order in <em>3 easy</em> steps</h2>
+      </div>
+      <ol class="hgl__steps">
+        <li><b>1</b><div><h4>Place your order</h4><p>Choose your colour and tap “Order now”. No card needed.</p></div></li>
+        <li><b>2</b><div><h4>We confirm with you</h4><p>We call or WhatsApp to confirm your order and address.</p></div></li>
+        <li><b>3</b><div><h4>Pay at your door</h4><p>Delivered in 3–5 working days. Pay the rider in cash.</p></div></li>
+      </ol>
+      <div class="hgl__cod-ctas">
+        <button type="button" class="hg-btn hg-btn--solid" data-hg-buynow>Order now — Cash on Delivery</button>
+        {%- if wa != blank -%}
+          <a class="hg-btn hg-btn--ghost" target="_blank" rel="noopener" href="https://wa.me/{{ wa }}?text={{ 'Hi HerGlam! I want to order the ' | append: product.title | url_encode }}">Order on WhatsApp</a>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="hg-head hg-reveal" style="margin-top:9rem">
+      <span class="hg-eyebrow">Questions</span>
+      <h2 class="hg-title">Good to <em>know</em></h2>
+    </div>
+    <div class="hgl__faq">
+      {%- for b in section.blocks -%}{%- if b.type == 'faq' -%}
+        <details class="hgl__q hg-reveal" {{ b.shopify_attributes }}><summary>{{ b.settings.q }}<span>+</span></summary><p>{{ b.settings.a }}</p></details>
+      {%- endif -%}{%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<div class="hg-sticky" id="hgSticky">
+  <div class="hg-sticky__info">
+    {%- if product.featured_media -%}{{ product.featured_media | image_url: width: 120 | image_tag: class: 'hg-sticky__img', alt: '' }}{%- endif -%}
+    <div><strong>{{ product.title }}</strong><span class="hg-sticky__price">{{ product.price | money_without_trailing_zeros }} · COD</span></div>
+  </div>
+  <button type="button" class="hg-btn hg-btn--solid" data-hg-buynow>Order now</button>
+</div>
+
+<script>
+(function(){
+  function currentVariant(){
+    var i=document.querySelector('form[action*="/cart/add"] input[name="id"]');
+    return i ? i.value : {{ product.selected_or_first_available_variant.id }};
+  }
+  function buy(btn){
+    btn.disabled=true; var t=btn.textContent; btn.textContent='Please wait…';
+    fetch('{{ routes.cart_add_url }}.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:[{id:Number(currentVariant()),quantity:1}]})})
+      .then(function(){ window.location.href='/checkout'; })
+      .catch(function(){ btn.disabled=false; btn.textContent=t; });
+  }
+  document.querySelectorAll('[data-hg-buynow]').forEach(function(b){ b.addEventListener('click',function(){ buy(b); }); });
+  var s=document.getElementById('hgSticky'), main=document.querySelector('product-form, .product-form');
+  if(s && main && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ s.classList.toggle('is-on', !e[0].isIntersecting && e[0].boundingClientRect.top<0); }).observe(main);
+  }
+})();
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "HerGlam ad landing",
+  "blocks": [
+    { "type": "love", "name": "Reason", "settings": [
+      { "type": "text", "id": "title", "label": "Title", "default": "Crystal bow" },
+      { "type": "text", "id": "text", "label": "Text", "default": "A sparkling crystal-studded bow." } ] },
+    { "type": "faq", "name": "FAQ", "settings": [
+      { "type": "text", "id": "q", "label": "Question", "default": "Do you offer Cash on Delivery?" },
+      { "type": "textarea", "id": "a", "label": "Answer", "default": "Yes, all over Pakistan." } ] }
+  ],
+  "presets": [{ "name": "HerGlam ad landing" }]
+}
+{% endschema %}
