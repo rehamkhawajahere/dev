@@ -17,7 +17,7 @@
         "a1": {
           "type": "announcement",
           "settings": {
-            "text": "\u2726 Free delivery on orders above Rs 1,200 \u2726",
+            "text": "\u2726 Free delivery on orders above Rs 1,199 \u2726",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
             "link": ""
