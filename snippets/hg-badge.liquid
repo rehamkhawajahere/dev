@@ -1,12 +1,20 @@
 {%- liquid
   assign label = blank
   assign kind = blank
-  if product.tags contains 'new-in'
+  assign best_list = settings.hg_bestsellers | map: 'handle'
+  assign new_list = settings.hg_new_in | map: 'handle'
+  if best_list contains product.handle
+    assign label = 'Bestseller'
+    assign kind = 'best'
+  elsif new_list contains product.handle
     assign label = 'New In'
     assign kind = 'new'
   elsif product.tags contains 'bestseller'
     assign label = 'Bestseller'
     assign kind = 'best'
+  elsif product.tags contains 'new-in'
+    assign label = 'New In'
+    assign kind = 'new'
   endif
 -%}
 {%- if label != blank -%}

@@ -191,7 +191,14 @@
           }
         }
       },
-      "hg_whatsapp": "923329932094"
+      "hg_whatsapp": "923329932094",
+      "hg_bestsellers": [
+        "crystal-bow-clutch"
+      ],
+      "hg_new_in": [
+        "velvet-box-clutch",
+        "velvet-crystal-clutch"
+      ]
     }
   }
 }

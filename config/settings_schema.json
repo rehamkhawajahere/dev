@@ -1475,6 +1475,18 @@
         "id": "hg_whatsapp",
         "label": "WhatsApp number (e.g. 923001234567)",
         "info": "Shows a floating WhatsApp button when filled."
+      },
+      {
+        "type": "product_list",
+        "id": "hg_bestsellers",
+        "label": "Products with Bestseller badge",
+        "limit": 20
+      },
+      {
+        "type": "product_list",
+        "id": "hg_new_in",
+        "label": "Products with New In badge",
+        "limit": 20
       }
     ]
   }
