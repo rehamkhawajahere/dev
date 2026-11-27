@@ -303,3 +303,4 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
   .hg-collage__price{width:9.6rem;height:9.6rem;font-size:1.9rem;right:-2%;bottom:-4%}
   .hg-collage__item--1 figcaption{bottom:1.4rem;font-size:.9rem}
 }
+.hg-hero__badge{transition:opacity .6s}.hg-hero:has(.hg-hero__slide--collage.is-active) .hg-hero__badge{opacity:0;pointer-events:none}
