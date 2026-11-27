@@ -1,0 +1,115 @@
+{%- comment -%} HerGlam luxury hero slideshow {%- endcomment -%}
+<section class="hg-hero" id="hg-hero-{{ section.id }}" style="--hg-speed: {{ section.settings.speed }}s;">
+  <div class="hg-hero__track">
+    {%- for block in section.blocks -%}
+      <div class="hg-hero__slide{% if forloop.first %} is-active{% endif %}" data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+        <div class="hg-hero__media">
+          <picture>
+            {%- if block.settings.image_mobile != blank -%}
+              <source media="(max-width: 749px)" srcset="{{ block.settings.image_mobile | image_url: width: 1080 }}">
+            {%- elsif block.settings.asset_mobile != blank -%}
+              <source media="(max-width: 749px)" srcset="{{ block.settings.asset_mobile | asset_url }}">
+            {%- endif -%}
+            {%- if block.settings.image != blank -%}
+              {{ block.settings.image | image_url: width: 2400 | image_tag: loading: 'eager', sizes: '100vw', alt: block.settings.heading }}
+            {%- else -%}
+              <img src="{{ block.settings.asset_desktop | asset_url }}" alt="{{ block.settings.heading | strip_html | escape }}" width="2400" height="1100" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+            {%- endif -%}
+          </picture>
+        </div>
+        <div class="hg-hero__content">
+          <div class="hg-hero__inner">
+            {%- if block.settings.eyebrow != blank -%}<span class="hg-eyebrow">{{ block.settings.eyebrow }}</span>{%- endif -%}
+            <h2 class="hg-title hg-hero__title">{{ block.settings.heading }}</h2>
+            {%- if block.settings.text != blank -%}<p class="hg-hero__text">{{ block.settings.text }}</p>{%- endif -%}
+            <div class="hg-hero__ctas">
+              {%- if block.settings.button_label != blank -%}
+                <a class="hg-btn hg-btn--solid" href="{{ block.settings.button_link | default: routes.all_products_collection_url }}">
+                  {{ block.settings.button_label }}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                </a>
+              {%- endif -%}
+              {%- if block.settings.button2_label != blank -%}
+                <a class="hg-btn hg-btn--ghost hg-hero__btn2" href="{{ block.settings.button2_link | default: routes.all_products_collection_url }}">{{ block.settings.button2_label }}</a>
+              {%- endif -%}
+            </div>
+          </div>
+        </div>
+      </div>
+    {%- endfor -%}
+
+    {%- if section.settings.badge_top != blank -%}
+      <div class="hg-hero__badge"><div>{{ section.settings.badge_top }}<strong>{{ section.settings.badge_main }}</strong>{{ section.settings.badge_bottom }}</div></div>
+    {%- endif -%}
+
+    {%- if section.blocks.size > 1 -%}
+      <button class="hg-hero__arrow hg-hero__arrow--prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="hg-hero__arrow hg-hero__arrow--next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="hg-hero__nav">
+        {%- for block in section.blocks -%}
+          <button class="hg-hero__dot{% if forloop.first %} is-active{% endif %}" type="button" aria-label="Go to slide {{ forloop.index }}"><span></span></button>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.getElementById('hg-hero-{{ section.id }}');
+    if (!root) return;
+    var slides = root.querySelectorAll('.hg-hero__slide');
+    var dots = root.querySelectorAll('.hg-hero__dot');
+    if (slides.length < 2) return;
+    var i = 0, timer, speed = {{ section.settings.speed }} * 1000;
+    function go(n) {
+      slides[i].classList.remove('is-active');
+      dots.forEach(function (d, k) { d.classList.remove('is-active'); d.classList.toggle('is-done', k < n); });
+      i = (n + slides.length) % slides.length;
+      slides[i].classList.add('is-active');
+      void dots[i].offsetWidth; dots[i].classList.add('is-active');
+      clearTimeout(timer); timer = setTimeout(function () { go(i + 1); }, speed);
+    }
+    dots.forEach(function (d, k) { d.addEventListener('click', function () { go(k); }); });
+    root.querySelector('.hg-hero__arrow--prev').addEventListener('click', function () { go(i - 1); });
+    root.querySelector('.hg-hero__arrow--next').addEventListener('click', function () { go(i + 1); });
+    var x0 = null;
+    root.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    root.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    timer = setTimeout(function () { go(1); }, speed);
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "HerGlam hero",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "range", "id": "speed", "label": "Seconds per slide", "min": 3, "max": 12, "step": 1, "default": 6 },
+    { "type": "text", "id": "badge_top", "label": "Badge top line", "default": "All over" },
+    { "type": "text", "id": "badge_main", "label": "Badge main", "default": "Pakistan" },
+    { "type": "text", "id": "badge_bottom", "label": "Badge bottom line", "default": "Cash on Delivery" }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Desktop image (optional)" },
+        { "type": "image_picker", "id": "image_mobile", "label": "Mobile image (optional)" },
+        { "type": "text", "id": "asset_desktop", "label": "Built-in desktop image", "default": "hero-velvet-desktop.jpg" },
+        { "type": "text", "id": "asset_mobile", "label": "Built-in mobile image", "default": "hero-velvet-mobile.jpg" },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "New Collection" },
+        { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "The <em>Velvet</em> Edit" },
+        { "type": "text", "id": "text", "label": "Text" },
+        { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop now" },
+        { "type": "url", "id": "button_link", "label": "Button link" },
+        { "type": "text", "id": "button2_label", "label": "Second button label" },
+        { "type": "url", "id": "button2_link", "label": "Second button link" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "HerGlam hero", "blocks": [{ "type": "slide" }] }]
+}
+{% endschema %}

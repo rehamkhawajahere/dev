@@ -1,0 +1,310 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hg-hero",
+      "settings": {
+        "speed": 6,
+        "badge_top": "All over",
+        "badge_main": "Pakistan",
+        "badge_bottom": "Cash on Delivery"
+      },
+      "blocks": {
+        "s1": {
+          "type": "slide",
+          "settings": {
+            "asset_desktop": "hero-velvet-desktop.jpg",
+            "asset_mobile": "hero-velvet-mobile.jpg",
+            "eyebrow": "Wedding Season 2026",
+            "heading": "The <em>Velvet</em> Edit",
+            "text": "Rich velvet clutches with gold-tone frames and crystal clasps \u2014 made for shaadi nights, mehndi and every Eid.",
+            "button_label": "Shop velvet",
+            "button_link": "shopify://collections/clutches",
+            "button2_label": "View all",
+            "button2_link": "shopify://collections/all"
+          }
+        },
+        "s2": {
+          "type": "slide",
+          "settings": {
+            "asset_desktop": "hero-sparkle-desktop.jpg",
+            "asset_mobile": "hero-sparkle-mobile.jpg",
+            "eyebrow": "Party Ready",
+            "heading": "Made to <em>sparkle</em>",
+            "text": "Glitter clutches in gold, blush pink and silver. One piece, every outfit.",
+            "button_label": "Shop glitter",
+            "button_link": "shopify://collections/clutches",
+            "button2_label": "New arrivals",
+            "button2_link": "shopify://collections/all"
+          }
+        },
+        "s3": {
+          "type": "slide",
+          "settings": {
+            "asset_desktop": "hero-everyday-desktop.jpg",
+            "asset_mobile": "hero-everyday-mobile.jpg",
+            "eyebrow": "Everyday Cute",
+            "heading": "Little bags, <em>big</em> mood",
+            "text": "Crossbody bags and wallets for class, work and coffee dates \u2014 starting at Rs 1,249.",
+            "button_label": "Shop everyday",
+            "button_link": "shopify://collections/wallets",
+            "button2_label": "Handbags",
+            "button2_link": "shopify://collections/handbags"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "ticker": {
+      "type": "hg-marquee",
+      "settings": {
+        "speed": 36
+      },
+      "blocks": {
+        "t0": {
+          "type": "item",
+          "settings": {
+            "text": "Cash on Delivery all over Pakistan"
+          }
+        },
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Free delivery on orders above Rs 1,200"
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Delivered in 3\u20135 working days"
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Wedding season clutches now live"
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Follow us @herglam15"
+          }
+        }
+      },
+      "block_order": [
+        "t0",
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ]
+    },
+    "cats": {
+      "type": "hg-categories",
+      "settings": {
+        "eyebrow": "Shop by category",
+        "heading": "Find your <em>signature</em> piece"
+      },
+      "blocks": {
+        "c1": {
+          "type": "category",
+          "settings": {
+            "collection": "clutches",
+            "title": "Clutches",
+            "asset": "cat-clutches.jpg",
+            "cta": "Shop clutches"
+          }
+        },
+        "c2": {
+          "type": "category",
+          "settings": {
+            "collection": "handbags",
+            "title": "Handbags",
+            "asset": "cat-handbags.jpg",
+            "cta": "Shop handbags"
+          }
+        },
+        "c3": {
+          "type": "category",
+          "settings": {
+            "collection": "wallets",
+            "title": "Wallets",
+            "asset": "cat-wallets.jpg",
+            "cta": "Shop wallets"
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    "new": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "New arrivals",
+        "heading_size": "h1",
+        "description": "<p>Fresh styles, hand-picked for you.</p>",
+        "show_description": true,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "swipe_on_mobile": true,
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "spot": {
+      "type": "hg-split",
+      "settings": {
+        "product": "velvet-box-clutch",
+        "asset": "hg-feature-velvet.jpg",
+        "asset2": "hg-feature-black.jpg",
+        "tag": "Bestseller",
+        "eyebrow": "The Spotlight",
+        "heading": "Velvet, <em>made for</em> the shaadi season",
+        "text": "Soft, rich velvet wrapped in a polished gold-tone frame and finished with a sparkling crystal clasp. Compact enough for your phone, lipstick and cash \u2014 elegant enough to steal the show.",
+        "button_label": "Shop the clutch",
+        "reverse": false
+      },
+      "blocks": {
+        "b1": {
+          "type": "point",
+          "settings": {
+            "text": "Premium velvet in 4 jewel tones"
+          }
+        },
+        "b2": {
+          "type": "point",
+          "settings": {
+            "text": "Gold-tone frame & crystal clasp"
+          }
+        },
+        "b3": {
+          "type": "point",
+          "settings": {
+            "text": "Fits phone, cash & essentials"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    "clutch": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Clutch collection",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "clutches",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "swipe_on_mobile": true,
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "promise": {
+      "type": "hg-promise",
+      "settings": {
+        "eyebrow": "The HerGlam promise",
+        "heading": "Shop with <em>confidence</em>"
+      },
+      "blocks": {
+        "u1": {
+          "type": "usp",
+          "settings": {
+            "icon": "cash",
+            "title": "Cash on Delivery",
+            "text": "Pay in cash when your order arrives \u2014 anywhere in Pakistan."
+          }
+        },
+        "u2": {
+          "type": "usp",
+          "settings": {
+            "icon": "truck",
+            "title": "Free delivery",
+            "text": "On orders of Rs 1,200 and above. Rs 250 otherwise."
+          }
+        },
+        "u3": {
+          "type": "usp",
+          "settings": {
+            "icon": "gift",
+            "title": "Gift-ready packing",
+            "text": "Every piece is checked and packed with care."
+          }
+        },
+        "u4": {
+          "type": "usp",
+          "settings": {
+            "icon": "chat",
+            "title": "Order confirmation",
+            "text": "We confirm every order with you before dispatch."
+          }
+        }
+      },
+      "block_order": [
+        "u1",
+        "u2",
+        "u3",
+        "u4"
+      ]
+    },
+    "insta": {
+      "type": "hg-insta",
+      "settings": {
+        "eyebrow": "@herglam15",
+        "heading": "Join the <em>HerGlam</em> girls",
+        "text": "New arrivals, styling ideas and restocks \u2014 first on Instagram.",
+        "url": "https://instagram.com/herglam15",
+        "button_label": "Follow on Instagram"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "ticker",
+    "cats",
+    "new",
+    "spot",
+    "clutch",
+    "promise",
+    "insta"
+  ]
+}

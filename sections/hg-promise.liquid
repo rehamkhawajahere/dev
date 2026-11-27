@@ -1,0 +1,38 @@
+<section class="hg-promise">
+  <div class="hg-head hg-reveal">
+    <span class="hg-eyebrow">{{ section.settings.eyebrow }}</span>
+    <h2 class="hg-title">{{ section.settings.heading }}</h2>
+  </div>
+  <div class="hg-promise__grid">
+    {%- for block in section.blocks -%}
+      <div class="hg-usp hg-reveal" style="transition-delay: {{ forloop.index0 | times: 100 }}ms" {{ block.shopify_attributes }}>
+        <div class="hg-usp__icon">
+          {%- case block.settings.icon -%}
+            {%- when 'cash' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></svg>
+            {%- when 'truck' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg>
+            {%- when 'gift' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="9" width="17" height="11" rx="1"/><path d="M2.5 9h19v-3h-19zM12 6v14M12 6c-2-3-6-3-6-.5S12 6 12 6zm0 0c2-3 6-3 6-.5S12 6 12 6z"/></svg>
+            {%- when 'chat' -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg>
+            {%- else -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l2.6 5.5 6 .8-4.4 4.2 1.1 6L12 16.6 6.7 19.5l1.1-6L3.4 9.3l6-.8z"/></svg>
+          {%- endcase -%}
+        </div>
+        <h3>{{ block.settings.title }}</h3>
+        <p>{{ block.settings.text }}</p>
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "HerGlam promise",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The HerGlam promise" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Shop with <em>confidence</em>" }
+  ],
+  "blocks": [{ "type": "usp", "name": "Promise", "settings": [
+    { "type": "select", "id": "icon", "label": "Icon", "options": [{"value":"cash","label":"Cash"},{"value":"truck","label":"Delivery"},{"value":"gift","label":"Gift"},{"value":"chat","label":"Chat"},{"value":"star","label":"Star"}], "default": "cash" },
+    { "type": "text", "id": "title", "label": "Title", "default": "Cash on Delivery" },
+    { "type": "text", "id": "text", "label": "Text", "default": "Pay when your order arrives." }
+  ]}],
+  "presets": [{ "name": "HerGlam promise" }]
+}
+{% endschema %}

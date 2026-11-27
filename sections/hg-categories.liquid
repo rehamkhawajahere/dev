@@ -1,0 +1,46 @@
+<section class="hg-cats">
+  <div class="hg-head hg-reveal">
+    {%- if section.settings.eyebrow != blank -%}<span class="hg-eyebrow">{{ section.settings.eyebrow }}</span>{%- endif -%}
+    <h2 class="hg-title">{{ section.settings.heading }}</h2>
+    <div class="hg-ornament">✦</div>
+  </div>
+  <div class="hg-cats__grid">
+    {%- for block in section.blocks -%}
+      {%- assign col = block.settings.collection -%}
+      <a class="hg-cat hg-reveal" style="transition-delay: {{ forloop.index0 | times: 120 }}ms" href="{% if col != blank %}{{ col.url }}{% else %}{{ routes.all_products_collection_url }}{% endif %}" {{ block.shopify_attributes }}>
+        <div class="hg-cat__frame">
+          {%- if col != blank and col.products_count > 0 -%}<span class="hg-cat__count">{{ col.products_count }} styles</span>{%- endif -%}
+          {%- if block.settings.image != blank -%}
+            {{ block.settings.image | image_url: width: 1000 | image_tag: loading: 'lazy', alt: block.settings.title }}
+          {%- else -%}
+            <img src="{{ block.settings.asset | asset_url }}" alt="{{ block.settings.title | escape }}" loading="lazy" width="1000" height="1250">
+          {%- endif -%}
+        </div>
+        <div class="hg-cat__label">
+          <h3>{{ block.settings.title }}</h3>
+          <span>{{ block.settings.cta }} →</span>
+        </div>
+      </a>
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "HerGlam categories",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Shop by category" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Find your <em>signature</em> piece" }
+  ],
+  "blocks": [{
+    "type": "category", "name": "Category",
+    "settings": [
+      { "type": "collection", "id": "collection", "label": "Collection" },
+      { "type": "text", "id": "title", "label": "Title", "default": "Clutches" },
+      { "type": "image_picker", "id": "image", "label": "Image (optional)" },
+      { "type": "text", "id": "asset", "label": "Built-in image", "default": "cat-clutches.jpg" },
+      { "type": "text", "id": "cta", "label": "Link text", "default": "Shop now" }
+    ]
+  }],
+  "presets": [{ "name": "HerGlam categories", "blocks": [{ "type": "category" }] }]
+}
+{% endschema %}
