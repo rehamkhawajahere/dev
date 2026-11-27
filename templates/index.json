@@ -88,7 +88,7 @@
         "t1": {
           "type": "item",
           "settings": {
-            "text": "Free delivery on orders above Rs 1,999"
+            "text": "Free delivery on orders above Rs 1,200"
           }
         },
         "t2": {
@@ -281,7 +281,7 @@
           "settings": {
             "icon": "truck",
             "title": "Free delivery",
-            "text": "On orders of Rs 1,999 and above. Rs 250 otherwise."
+            "text": "On orders of Rs 1,200 and above. Rs 250 otherwise."
           }
         },
         "u3": {
