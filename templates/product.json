@@ -107,8 +107,8 @@
         "l1": {
           "type": "love",
           "settings": {
-            "title": "Crystal bow detail",
-            "text": "A sparkling crystal-studded bow that catches the light at every angle."
+            "title": "Crystal charm detail",
+            "text": "A sparkling crystal-studded charm that catches the light at every angle."
           }
         },
         "l2": {
@@ -121,15 +121,15 @@
         "l3": {
           "type": "love",
           "settings": {
-            "title": "Fits your essentials",
-            "text": "Phone, cash, cards and lipstick \u2014 everything you need for the night."
+            "title": "Gold chain strap",
+            "text": "Carry it in your hand or wear it on your shoulder — two looks in one."
           }
         },
         "l4": {
           "type": "love",
           "settings": {
             "title": "Every occasion",
-            "text": "Shaadi, mehndi, Eid dawat or a dinner out \u2014 it goes with everything."
+            "text": "Shaadi, mehndi, Eid dawat or a dinner out — it goes with everything."
           }
         },
         "f1": {
@@ -150,7 +150,7 @@
           "type": "faq",
           "settings": {
             "q": "How long does delivery take?",
-            "a": "Usually 3\u20135 working days after we confirm your order."
+            "a": "Usually 3–5 working days after we confirm your order."
           }
         },
         "f4": {

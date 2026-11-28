@@ -35,10 +35,10 @@
         "a0": {
           "type": "announcement",
           "settings": {
-            "text": "✦ Bestseller: Crystal Bow Clutch — Shop now ✦",
+            "text": "✦ Bestseller: Crystal Charm Clutch — Shop now ✦",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
-            "link": "shopify://products/crystal-bow-clutch"
+            "link": "shopify://products/crystal-charm-clutch"
           }
         }
       },
