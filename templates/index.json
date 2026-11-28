@@ -154,12 +154,22 @@
             "asset": "cat-wallets.jpg",
             "cta": "Shop wallets"
           }
+        },
+        "c4": {
+          "type": "category",
+          "settings": {
+            "collection": "kids",
+            "title": "Kids",
+            "asset": "cat-kids.jpg",
+            "cta": "Shop kids"
+          }
         }
       },
       "block_order": [
         "c1",
         "c2",
-        "c3"
+        "c3",
+        "c4"
       ]
     },
     "new": {

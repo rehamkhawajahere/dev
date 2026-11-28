@@ -312,3 +312,6 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 .hg-collage__item--2 img,.hg-collage__item--3 img{object-position:50% 55%;transform:scale(1.35)}
 .hg-hero__slide.is-active .hg-collage__item--2 img,.hg-hero__slide.is-active .hg-collage__item--3 img{transform:scale(1.25)}
 .hg-collage__price{right:4%;bottom:0}
+.hg-cats__grid:has(> .hg-cat:nth-child(4)){grid-template-columns:repeat(4,1fr);gap:2.4rem}
+.hg-cats__grid:has(> .hg-cat:nth-child(4)) .hg-cat__label h3{font-size:2.4rem}
+@media screen and (max-width:749px){.hg-cats__grid:has(> .hg-cat:nth-child(4)){grid-template-columns:none}}
