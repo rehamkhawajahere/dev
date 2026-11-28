@@ -1,0 +1,49 @@
+{%- comment -%} Two campaign tiles side by side {%- endcomment -%}
+<section class="hg-duo">
+  <div class="hg-duo__grid">
+    {%- for b in section.blocks -%}
+      {%- assign bp = b.settings.product -%}
+      {%- assign bc = b.settings.collection -%}
+      {%- if bc != blank -%}{%- assign url = bc.url -%}{%- assign price = bc.products.first.price -%}{%- assign img = bc.products.first.featured_image -%}
+      {%- elsif bp != blank -%}{%- assign url = bp.url -%}{%- assign price = bp.price -%}{%- assign img = bp.featured_image -%}
+      {%- else -%}{%- assign url = routes.all_products_collection_url -%}{%- assign price = nil -%}{%- assign img = nil -%}{%- endif -%}
+      <a class="hg-duo__tile hg-duo__tile--{{ b.settings.mood }} hg-reveal" href="{{ url }}" style="transition-delay:{{ forloop.index0 | times: 120 }}ms" {{ b.shopify_attributes }}>
+        <div class="hg-duo__body">
+          <span class="hg-duo__eyebrow">{{ b.settings.eyebrow }}</span>
+          <h2 class="hg-title hg-duo__title">{{ b.settings.heading }}</h2>
+          <p class="hg-duo__text">{{ b.settings.text }}</p>
+          {%- if price -%}<p class="hg-duo__price"><small>{{ b.settings.price_label }}</small> {{ price | money_without_trailing_zeros }}</p>{%- endif -%}
+          <span class="hg-duo__cta">{{ b.settings.button_label }}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <div class="hg-duo__media">
+          <span class="hg-duo__ring" aria-hidden="true"></span>
+          {%- if b.settings.image != blank -%}{{ b.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(max-width: 749px) 45vw, 22vw' }}
+          {%- elsif img -%}{{ img | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(max-width: 749px) 45vw, 22vw' }}{%- endif -%}
+        </div>
+      </a>
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "HerGlam campaign tiles",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 2,
+  "blocks": [{
+    "type": "tile", "name": "Tile",
+    "settings": [
+      { "type": "select", "id": "mood", "label": "Colour mood", "default": "lux", "options": [{ "value": "lux", "label": "Wine & gold" }, { "value": "kids", "label": "Pastel (kids)" }] },
+      { "type": "product", "id": "product", "label": "Product" },
+      { "type": "collection", "id": "collection", "label": "Or collection" },
+      { "type": "image_picker", "id": "image", "label": "Image (optional)" },
+      { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Bestseller" },
+      { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Evening <em>sparkle</em>" },
+      { "type": "text", "id": "text", "label": "Text" },
+      { "type": "text", "id": "price_label", "label": "Price label", "default": "Only" },
+      { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop now" }
+    ]
+  }],
+  "presets": [{ "name": "HerGlam campaign tiles", "blocks": [{ "type": "tile" }, { "type": "tile" }] }]
+}
+{% endschema %}

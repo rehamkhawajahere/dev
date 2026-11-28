@@ -40,10 +40,20 @@
             "color_scheme": "scheme-4",
             "link": "shopify://products/crystal-charm-clutch"
           }
+        },
+        "ak": {
+          "type": "announcement",
+          "settings": {
+            "text": "✦ New: Kids bags, Rs 1,199 — Shop kids ✦",
+            "text_alignment": "center",
+            "color_scheme": "scheme-4",
+            "link": "shopify://collections/kids"
+          }
         }
       },
       "block_order": [
         "a0",
+        "ak",
         "a1",
         "a2"
       ]

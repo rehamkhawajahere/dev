@@ -4,10 +4,19 @@
     {%- for block in section.blocks -%}
       {%- if block.type == 'collage' -%}
       {%- assign cp = block.settings.product -%}
-      <div class="hg-hero__slide hg-hero__slide--collage{% if forloop.first %} is-active{% endif %}" data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+      {%- assign cc = block.settings.collection -%}
+      <div class="hg-hero__slide hg-hero__slide--collage hg-hero__slide--{{ block.settings.mood | default: 'lux' }}{% if forloop.first %} is-active{% endif %}" data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
         <div class="hg-collage__bg" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
         <div class="hg-collage">
-          {%- if cp != blank -%}
+          {%- if cc != blank and cc.products_count > 0 -%}
+            {%- for pr in cc.products limit: 3 -%}
+              <figure class="hg-collage__item hg-collage__item--{{ forloop.index }}">
+                {{ pr.featured_image | image_url: width: 1100 | image_tag: loading: 'eager', sizes: '(max-width: 749px) 70vw, 34vw', alt: pr.title }}
+                {%- if forloop.index == 1 -%}<figcaption>{{ cc.title }}</figcaption>{%- endif -%}
+              </figure>
+            {%- endfor -%}
+            <div class="hg-collage__price"><small>{{ block.settings.price_label | default: 'Only' }}</small>{{ cc.products.first.price | money_without_trailing_zeros }}<em>Cash on Delivery</em></div>
+          {%- elsif cp != blank -%}
             {%- assign imgs = cp.media | where: 'media_type', 'image' -%}
             {%- for m in imgs limit: 3 -%}
               <figure class="hg-collage__item hg-collage__item--{{ forloop.index }}">
@@ -24,7 +33,7 @@
             <h2 class="hg-title hg-hero__title">{{ block.settings.heading }}</h2>
             {%- if block.settings.text != blank -%}<p class="hg-hero__text">{{ block.settings.text }}</p>{%- endif -%}
             <div class="hg-hero__ctas">
-              <a class="hg-btn hg-btn--solid" href="{% if cp != blank %}{{ cp.url }}{% else %}{{ routes.all_products_collection_url }}{% endif %}">{{ block.settings.button_label }}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+              <a class="hg-btn hg-btn--solid" href="{% if cc != blank %}{{ cc.url }}{% elsif cp != blank %}{{ cp.url }}{% else %}{{ routes.all_products_collection_url }}{% endif %}">{{ block.settings.button_label }}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
             </div>
           </div>
         </div>
@@ -143,6 +152,9 @@
       "name": "Product photo collage",
       "settings": [
         { "type": "product", "id": "product", "label": "Product (uses its first 3 photos)" },
+        { "type": "collection", "id": "collection", "label": "Or collection (uses first 3 products)" },
+        { "type": "select", "id": "mood", "label": "Colour mood", "default": "lux", "options": [{ "value": "lux", "label": "Champagne" }, { "value": "kids", "label": "Pastel (kids)" }] },
+        { "type": "text", "id": "price_label", "label": "Price label", "default": "Only" },
         { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Bestseller" },
         { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Tied with a <em>sparkle</em>" },
         { "type": "text", "id": "text", "label": "Text" },

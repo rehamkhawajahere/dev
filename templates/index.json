@@ -9,48 +9,6 @@
         "badge_bottom": "Cash on Delivery"
       },
       "blocks": {
-        "s1": {
-          "type": "slide",
-          "settings": {
-            "asset_desktop": "hero-velvet-desktop.jpg",
-            "asset_mobile": "hero-velvet-mobile.jpg",
-            "eyebrow": "Wedding Season 2026",
-            "heading": "The <em>Velvet</em> Edit",
-            "text": "Rich velvet clutches with gold-tone frames and crystal clasps — made for shaadi nights, mehndi and every Eid.",
-            "button_label": "Shop velvet",
-            "button_link": "shopify://collections/clutches",
-            "button2_label": "View all",
-            "button2_link": "shopify://collections/all"
-          }
-        },
-        "s2": {
-          "type": "slide",
-          "settings": {
-            "asset_desktop": "hero-sparkle-desktop.jpg",
-            "asset_mobile": "hero-sparkle-mobile.jpg",
-            "eyebrow": "Party Ready",
-            "heading": "Made to <em>sparkle</em>",
-            "text": "Glitter clutches in gold, blush pink and silver. One piece, every outfit.",
-            "button_label": "Shop glitter",
-            "button_link": "shopify://collections/clutches",
-            "button2_label": "New arrivals",
-            "button2_link": "shopify://collections/all"
-          }
-        },
-        "s3": {
-          "type": "slide",
-          "settings": {
-            "asset_desktop": "hero-everyday-desktop.jpg",
-            "asset_mobile": "hero-everyday-mobile.jpg",
-            "eyebrow": "Everyday Cute",
-            "heading": "Little bags, <em>big</em> mood",
-            "text": "Crossbody bags and wallets for class, work and coffee dates — starting at just Rs 999.",
-            "button_label": "Shop everyday",
-            "button_link": "shopify://collections/wallets",
-            "button2_label": "Handbags",
-            "button2_link": "shopify://collections/handbags"
-          }
-        },
         "s0": {
           "type": "collage",
           "settings": {
@@ -60,13 +18,23 @@
             "text": "A shimmer envelope clutch with a crystal charm, gold-tone bar and chain strap — in Black, Maroon & Grey. Cash on Delivery all over Pakistan.",
             "button_label": "Shop the clutch"
           }
+        },
+        "k0": {
+          "type": "collage",
+          "settings": {
+            "collection": "kids",
+            "mood": "kids",
+            "price_label": "Only",
+            "eyebrow": "New · Kids collection",
+            "heading": "Little bags, <em>big smiles</em>",
+            "text": "Beaded, glossy and charm-covered mini bags in candy colours — the cutest Eid & birthday gift.",
+            "button_label": "Shop kids bags"
+          }
         }
       },
       "block_order": [
         "s0",
-        "s1",
-        "s2",
-        "s3"
+        "k0"
       ]
     },
     "ticker": {
@@ -96,7 +64,7 @@
         "t3": {
           "type": "item",
           "settings": {
-            "text": "Wedding season clutches now live"
+            "text": "New: Kids bags in candy colours — Rs 1,199"
           }
         },
         "t4": {
@@ -323,12 +291,91 @@
         "url": "https://instagram.com/herglam15",
         "button_label": "Follow on Instagram"
       }
+    },
+    "duo": {
+      "type": "hg-duo",
+      "blocks": {
+        "d1": {
+          "type": "tile",
+          "settings": {
+            "mood": "lux",
+            "product": "crystal-charm-clutch",
+            "eyebrow": "Bestseller",
+            "heading": "The <em>Crystal Charm</em> Clutch",
+            "text": "Sparkling evening clutch in Black, Maroon & Grey.",
+            "price_label": "Only",
+            "button_label": "Shop the clutch"
+          }
+        },
+        "d2": {
+          "type": "tile",
+          "settings": {
+            "mood": "kids",
+            "collection": "kids",
+            "eyebrow": "New for girls",
+            "heading": "Little <em>Glam</em> bags",
+            "text": "Candy-colour mini bags with charms & beads.",
+            "price_label": "Only",
+            "button_label": "Shop kids"
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2"
+      ],
+      "settings": {}
+    },
+    "kids": {
+      "type": "hg-kids",
+      "blocks": {
+        "p1": {
+          "type": "pill",
+          "settings": {
+            "text": "🎀 Perfect Eid gift"
+          }
+        },
+        "p2": {
+          "type": "pill",
+          "settings": {
+            "text": "🍓 Cute charms"
+          }
+        },
+        "p3": {
+          "type": "pill",
+          "settings": {
+            "text": "🌈 Up to 6 colours"
+          }
+        },
+        "p4": {
+          "type": "pill",
+          "settings": {
+            "text": "🚚 Cash on Delivery"
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "settings": {
+        "collection": "kids",
+        "limit": 4,
+        "eyebrow": "For little girls",
+        "heading": "Little <em>Glam</em>",
+        "text": "Mini handbags and crossbody bags in candy colours — made for little hands and big smiles. Every kids bag just Rs 1,199.",
+        "button_label": "Shop all kids bags"
+      }
     }
   },
   "order": [
     "hero",
+    "duo",
     "ticker",
     "spot",
+    "kids",
     "cats",
     "new",
     "clutch",
