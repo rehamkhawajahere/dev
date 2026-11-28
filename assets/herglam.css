@@ -423,3 +423,4 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
   .hg-dot{width:1.1rem;height:1.1rem}
   .hg-kcard__price{font-size:1.3rem}
 }
+.hg-duo__cta{white-space:nowrap}
