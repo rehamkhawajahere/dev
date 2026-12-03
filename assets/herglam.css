@@ -450,3 +450,8 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
   .hgl__inside{grid-template-columns:1fr;gap:2.4rem;padding:1.6rem;margin-top:6rem}
   .hgl__inside-text .hg-btn{width:100%;justify-content:center}
 }
+
+.hg-offer{display:flex;gap:1.2rem;align-items:flex-start;margin:1.2rem 0 .4rem;padding:1.3rem 1.5rem;border:1px dashed var(--hg-gold);border-radius:14px;background:linear-gradient(120deg,#FBF3E6,#F6E7D6);color:var(--hg-ink);font-size:1.45rem;line-height:1.45}
+.hg-offer__tag{flex:none;background:var(--hg-wine);color:#fff;font-size:1rem;letter-spacing:.2em;text-transform:uppercase;padding:.5rem .9rem;border-radius:999px;margin-top:.15rem}
+.hg-offer b{color:var(--hg-wine)}
+.hg-offer small{display:block;margin-top:.3rem;font-size:1.2rem;color:var(--hg-muted)}
