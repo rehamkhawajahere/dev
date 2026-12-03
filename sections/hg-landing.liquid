@@ -17,6 +17,74 @@
       {%- endif -%}{%- endfor -%}
     </div>
 
+    {%- liquid
+      assign lk_hand = nil
+      assign lk_shoulder = nil
+      assign lk_table = nil
+      assign lk_inside = nil
+      for m in product.media
+        if m.media_type != 'image'
+          continue
+        endif
+        assign src = m.preview_image.src | downcase
+        if src contains 'mehndi'
+          assign lk_hand = m.preview_image
+        elsif src contains 'shoulder'
+          assign lk_shoulder = m.preview_image
+        elsif src contains 'dinner-table'
+          assign lk_table = m.preview_image
+        elsif src contains 'phone-inside'
+          assign lk_inside = m.preview_image
+        endif
+      endfor
+    -%}
+
+    {%- if lk_hand or lk_shoulder or lk_table -%}
+    <div class="hg-head hg-reveal" style="margin-top:9rem">
+      <span class="hg-eyebrow">See it styled</span>
+      <h2 class="hg-title">Made for <em>every</em> occasion</h2>
+    </div>
+    <div class="hgl__look">
+      {%- if lk_hand -%}
+        <figure class="hgl__look-item hgl__look-item--big hg-reveal">
+          {{ lk_hand | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 60vw, 100vw', alt: 'Crystal Charm Clutch in maroon held at a wedding' }}
+          <figcaption><span>Shaadi &amp; mehndi</span>Hold it in your hand</figcaption>
+        </figure>
+      {%- endif -%}
+      {%- if lk_shoulder -%}
+        <figure class="hgl__look-item hg-reveal" style="transition-delay:120ms">
+          {{ lk_shoulder | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 40vw, 100vw', alt: 'Black Crystal Charm Clutch worn on the shoulder' }}
+          <figcaption><span>Dinner &amp; dawat</span>Wear it on the chain</figcaption>
+        </figure>
+      {%- endif -%}
+      {%- if lk_table -%}
+        <figure class="hgl__look-item hg-reveal" style="transition-delay:240ms">
+          {{ lk_table | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 40vw, 100vw', alt: 'Black and maroon clutches on a wedding table' }}
+          <figcaption><span>Black · Maroon · Grey</span>Pick your mood</figcaption>
+        </figure>
+      {%- endif -%}
+    </div>
+    {%- endif -%}
+
+    {%- if lk_inside -%}
+    <div class="hgl__inside hg-reveal">
+      <div class="hgl__inside-img">
+        {{ lk_inside | image_url: width: 1200 | image_tag: loading: 'lazy', sizes: '(min-width: 750px) 50vw, 100vw', alt: 'Crystal Charm Clutch open with a phone, lipstick and cards inside' }}
+      </div>
+      <div class="hgl__inside-text">
+        <span class="hg-eyebrow">What fits inside</span>
+        <h2 class="hg-title">Small outside, <em>roomy</em> inside</h2>
+        <ul>
+          <li><b>Your phone</b> slides right in</li>
+          <li><b>Lipstick, cards &amp; cash</b> in the inner pockets</li>
+          <li><b>Keys</b> and your little extras</li>
+          <li><b>Magnetic snap</b> keeps everything secure</li>
+        </ul>
+        <button type="button" class="hg-btn hg-btn--solid" data-hg-buynow>Order now — Cash on Delivery</button>
+      </div>
+    </div>
+    {%- endif -%}
+
     {%- if product.variants.size > 1 -%}
     <div class="hg-head hg-reveal" style="margin-top:9rem">
       <span class="hg-eyebrow">Pick your shade</span>

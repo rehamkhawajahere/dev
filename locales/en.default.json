@@ -183,7 +183,7 @@
       "taxes_included": "Taxes included.",
       "duties_included": "Duties included.",
       "duties_and_taxes_included": "Duties and taxes included.",
-      "shipping_policy_html": "<a href=\"{{ link }}\">Shipping</a> calculated at checkout."
+      "shipping_policy_html": "<b>FREE delivery</b> on orders above Rs 1,199 · Cash on Delivery"
     },
     "modal": {
       "label": "Media gallery"

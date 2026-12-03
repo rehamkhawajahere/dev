@@ -424,3 +424,28 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
   .hg-kcard__price{font-size:1.3rem}
 }
 .hg-duo__cta{white-space:nowrap}
+
+/* Product lookbook + what fits */
+.hgl__look{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:1.6rem;margin-top:3.6rem}
+.hgl__look-item{position:relative;margin:0;overflow:hidden;border-radius:18px;background:var(--hg-champagne)}
+.hgl__look-item--big{grid-row:1 / span 2}
+.hgl__look-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s var(--hg-ease)}
+.hgl__look-item:hover img{transform:scale(1.04)}
+.hgl__look-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:5rem 2.2rem 2rem;color:#fff;font-family:var(--hg-serif);font-size:2.2rem;line-height:1.15;background:linear-gradient(to top,rgba(30,12,16,.72),rgba(30,12,16,0))}
+.hgl__look-item figcaption span{display:block;font-family:inherit;font-size:1.05rem;letter-spacing:.3em;text-transform:uppercase;color:var(--hg-gold-2);margin-bottom:.6rem}
+.hgl__inside{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;margin-top:9rem;background:var(--hg-cream);border-radius:22px;padding:3rem}
+.hgl__inside-img img{width:100%;height:auto;display:block;border-radius:16px}
+.hgl__inside-text .hg-title{font-size:clamp(3rem,3.6vw,4.4rem);margin:1.2rem 0 2.4rem}
+.hgl__inside-text ul{list-style:none;padding:0;margin:0 0 3rem}
+.hgl__inside-text li{position:relative;padding:1.2rem 0 1.2rem 3.2rem;border-bottom:1px solid rgba(43,29,26,.08);font-size:1.6rem;color:var(--hg-muted)}
+.hgl__inside-text li::before{content:"✦";position:absolute;left:0;top:1.1rem;color:var(--hg-gold)}
+.hgl__inside-text li b{color:var(--hg-ink);font-weight:600}
+@media (max-width:749px){
+  .hgl__look{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:1rem}
+  .hgl__look-item--big{grid-column:1 / span 2;grid-row:auto;aspect-ratio:1}
+  .hgl__look-item{aspect-ratio:1}
+  .hgl__look-item figcaption{font-size:1.6rem;padding:3rem 1.2rem 1.2rem}
+  .hgl__look-item figcaption span{font-size:.9rem;letter-spacing:.2em}
+  .hgl__inside{grid-template-columns:1fr;gap:2.4rem;padding:1.6rem;margin-top:6rem}
+  .hgl__inside-text .hg-btn{width:100%;justify-content:center}
+}
