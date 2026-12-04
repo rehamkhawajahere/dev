@@ -91,11 +91,11 @@
     else items.push({id:+a,quantity:1});
     return items;
   };
+  window.hgGoCheckout=function(items){
+    window.location.href='/cart/'+items.map(function(i){return i.id+':'+i.quantity;}).join(',');
+  };
   document.getElementById('hgBundleCta').addEventListener('click',function(){
-    var btn=this; btn.disabled=true; var t=btn.innerHTML; btn.textContent='Please wait…';
-    fetch('{{ routes.cart_add_url }}.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:window.hgBundleItems()})})
-      .then(function(r){ if(!r.ok) throw 0; window.location.href='/checkout'; })
-      .catch(function(){ btn.disabled=false; btn.innerHTML=t; });
+    window.hgGoCheckout(window.hgBundleItems());
   });
   render();
 })();
