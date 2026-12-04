@@ -91,11 +91,18 @@
     else items.push({id:+a,quantity:1});
     return items;
   };
-  window.hgGoCheckout=function(items){
-    window.location.href='/cart/'+items.map(function(i){return i.id+':'+i.quantity;}).join(',');
+  window.hgGoCheckout=function(items,btn){
+    var t=btn?btn.innerHTML:'';
+    if(btn){ btn.disabled=true; btn.textContent='Please wait…'; }
+    var reset=function(){ if(btn){ btn.disabled=false; btn.innerHTML=t; } };
+    window.addEventListener('pageshow',reset,{once:true});
+    var post=function(u,b){ return fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(function(r){ if(!r.ok) throw 0; return r; }); };
+    post('/cart/clear.js',{}).then(function(){ return post('/cart/add.js',{items:items}); })
+      .then(function(){ window.location.href='/checkout'; })
+      .catch(reset);
   };
   document.getElementById('hgBundleCta').addEventListener('click',function(){
-    window.hgGoCheckout(window.hgBundleItems());
+    window.hgGoCheckout(window.hgBundleItems(),this);
   });
   render();
 })();
