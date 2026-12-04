@@ -493,3 +493,5 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 .hgb__chip:disabled{opacity:.4;cursor:not-allowed}
 .hgb__cta{width:100%;justify-content:center;letter-spacing:.12em}
 .hgb__note{text-align:center;font-size:1.2rem;color:var(--hg-muted);margin:.9rem 0 0}
+
+.hgb__cta{display:block;text-align:center;letter-spacing:.1em;font-size:1.3rem;padding:1.7rem 2rem;line-height:1.4}

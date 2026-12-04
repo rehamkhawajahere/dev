@@ -82,7 +82,7 @@
   root.querySelectorAll('.hgb__chip').forEach(function(b){
     b.addEventListener('click',function(){
       var wrap=b.closest('.hgb__pick'); wrap.querySelectorAll('.hgb__chip').forEach(function(x){x.classList.remove('is-on');});
-      b.classList.add('is-on'); syncMain(b.dataset.name);
+      b.classList.add('is-on'); if(wrap.dataset.slot==='1') syncMain(b.dataset.name);
     });
   });
   window.hgBundleItems=function(){
