@@ -6,7 +6,7 @@
 {%- assign save = 39900 -%}
 {%- assign two_full = one | times: 2 -%}
 {%- assign two = two_full | minus: save -%}
-{%- assign each2 = two | divided_by: 200 | round | times: 100 -%}
+{%- assign each2 = two | divided_by: 200 | times: 100 -%}
 {%- assign sel = product.selected_or_first_available_variant -%}
 <div class="hgb" id="hgBundle" data-one="{{ one }}" data-two="{{ two }}">
   <div class="hgb__head"><span></span><b>Choose your deal</b><span></span></div>
@@ -29,9 +29,9 @@
       <span class="hgb__title">Buy 2 · Save {{ save | money_without_trailing_zeros }}</span>
       <span class="hgb__sub">Mix any 2 colours</span>
     </span>
-    <span class="hgb__price"><b>{{ two | money_without_trailing_zeros }}</b><s>{{ two_full | money_without_trailing_zeros }}</s></span>
+    <span class="hgb__price"><b>{{ each2 | money_without_trailing_zeros }}<em>/each</em></b><s>{{ one | money_without_trailing_zeros }}</s></span>
     <ul class="hgb__perks">
-      <li>Just {{ each2 | money_without_trailing_zeros }} each</li>
+      <li>Total {{ two | money_without_trailing_zeros }} for 2 <s>{{ two_full | money_without_trailing_zeros }}</s></li>
       <li>FREE delivery</li>
       <li>Cash on Delivery</li>
       <li>Perfect for gifting</li>
