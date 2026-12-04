@@ -1,9 +1,9 @@
 {%- comment -%}
   HerGlam bundle picker (Buy 1 / Buy 2). Buy 2 price matches the automatic
-  "Buy 2 Clutches - Save Rs 399" discount in Shopify admin.
+  "Buy 2 Clutches - Save Rs 400" discount in Shopify admin.
 {%- endcomment -%}
 {%- assign one = product.price -%}
-{%- assign save = 39900 -%}
+{%- assign save = 40000 -%}
 {%- assign two_full = one | times: 2 -%}
 {%- assign two = two_full | minus: save -%}
 {%- assign each2 = two | divided_by: 200 | times: 100 -%}
