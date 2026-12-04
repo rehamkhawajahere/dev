@@ -147,7 +147,7 @@
   }
   function buy(btn){
     btn.disabled=true; var t=btn.textContent; btn.textContent='Please wait…';
-    fetch('{{ routes.cart_add_url }}.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:[{id:Number(currentVariant()),quantity:1}]})})
+    fetch('{{ routes.cart_add_url }}.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:(window.hgBundleItems?window.hgBundleItems():[{id:Number(currentVariant()),quantity:1}])})})
       .then(function(){ window.location.href='/checkout'; })
       .catch(function(){ btn.disabled=false; btn.textContent=t; });
   }

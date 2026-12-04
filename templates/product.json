@@ -51,7 +51,7 @@
         "hg_offer": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{%- if product.handle == 'crystal-charm-clutch' -%}<div class=\"hg-offer\"><span class=\"hg-offer__tag\">Offer</span><div><b>Buy 2, save Rs 399</b> — any 2 colours for <b>Rs 2,599</b> instead of Rs 2,998<small>FREE delivery · Cash on Delivery · Discount applied automatically in cart</small></div></div>{%- endif -%}"
+            "custom_liquid": "{%- if product.handle == 'crystal-charm-clutch' -%}{% render 'hg-bundle', product: product %}{%- endif -%}"
           }
         }
       },

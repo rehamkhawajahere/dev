@@ -1,0 +1,102 @@
+{%- comment -%}
+  HerGlam bundle picker (Buy 1 / Buy 2). Buy 2 price matches the automatic
+  "Buy 2 Clutches - Save Rs 399" discount in Shopify admin.
+{%- endcomment -%}
+{%- assign one = product.price -%}
+{%- assign save = 39900 -%}
+{%- assign two_full = one | times: 2 -%}
+{%- assign two = two_full | minus: save -%}
+{%- assign each2 = two | divided_by: 2 -%}
+{%- assign sel = product.selected_or_first_available_variant -%}
+<div class="hgb" id="hgBundle" data-one="{{ one }}" data-two="{{ two }}">
+  <div class="hgb__head"><span></span><b>Choose your deal</b><span></span></div>
+
+  <label class="hgb__opt" data-qty="1">
+    <input type="radio" name="hgb-qty" value="1">
+    <span class="hgb__radio"></span>
+    <span class="hgb__main">
+      <span class="hgb__title">Buy 1</span>
+      <span class="hgb__sub">1 clutch</span>
+    </span>
+    <span class="hgb__price"><b>{{ one | money_without_trailing_zeros }}</b><small>FREE delivery</small></span>
+  </label>
+
+  <label class="hgb__opt is-on" data-qty="2">
+    <span class="hgb__ribbon">Most popular</span>
+    <input type="radio" name="hgb-qty" value="2" checked>
+    <span class="hgb__radio"></span>
+    <span class="hgb__main">
+      <span class="hgb__title">Buy 2 · Save {{ save | money_without_trailing_zeros }}</span>
+      <span class="hgb__sub">Mix any 2 colours</span>
+    </span>
+    <span class="hgb__price"><b>{{ each2 | money_without_trailing_zeros }}<em>/each</em></b><s>{{ one | money_without_trailing_zeros }}</s></span>
+    <ul class="hgb__perks">
+      <li>Total {{ two | money_without_trailing_zeros }} for 2 <s>{{ two_full | money_without_trailing_zeros }}</s></li>
+      <li>FREE delivery</li>
+      <li>Cash on Delivery</li>
+      <li>Perfect for gifting</li>
+    </ul>
+  </label>
+
+  <div class="hgb__colours">
+    {%- for n in (1..2) -%}
+      <div class="hgb__pick" data-slot="{{ n }}"{% if n == 2 %} data-only2{% endif %}>
+        <span class="hgb__pick-label">{% if n == 1 %}Colour{% else %}2nd colour{% endif %}</span>
+        <div class="hgb__sw">
+          {%- for v in product.variants -%}
+            <button type="button" class="hgb__chip{% if v.id == sel.id %} is-on{% endif %}" data-id="{{ v.id }}" data-name="{{ v.title | escape }}"{% unless v.available %} disabled{% endunless %}>
+              {%- if v.featured_image -%}{{ v.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}
+              <span>{{ v.title }}</span>
+            </button>
+          {%- endfor -%}
+        </div>
+      </div>
+    {%- endfor -%}
+  </div>
+
+  <button type="button" class="hg-btn hg-btn--solid hgb__cta" id="hgBundleCta">
+    Order now — <span data-total>{{ two | money_without_trailing_zeros }}</span> · Cash on Delivery
+  </button>
+  <p class="hgb__note">Discount applied automatically · No card needed · Pay the rider in cash</p>
+</div>
+
+<script>
+(function(){
+  var root=document.getElementById('hgBundle'); if(!root) return;
+  var info=root.closest('.product__info-container')||document; info.classList&&info.classList.add('hgb-active');
+  var one=+root.dataset.one, two=+root.dataset.two;
+  function money(c){ return 'Rs ' + Math.round(c/100).toLocaleString('en-US'); }
+  function qty(){ var r=root.querySelector('input[name="hgb-qty"]:checked'); return r?+r.value:2; }
+  function picked(slot){ var b=root.querySelector('.hgb__pick[data-slot="'+slot+'"] .hgb__chip.is-on'); return b?b.dataset.id:null; }
+  function syncMain(name){
+    var inp=document.querySelector('variant-selects input[type="radio"][value="'+name.replace(/"/g,'\\"')+'"]');
+    if(inp && !inp.checked){ inp.checked=true; inp.dispatchEvent(new Event('change',{bubbles:true})); }
+  }
+  function render(){
+    var q=qty();
+    root.querySelectorAll('.hgb__opt').forEach(function(o){ o.classList.toggle('is-on', +o.dataset.qty===q); });
+    root.classList.toggle('is-two', q===2);
+    root.querySelector('[data-total]').textContent = money(q===2?two:one);
+  }
+  root.querySelectorAll('input[name="hgb-qty"]').forEach(function(r){ r.addEventListener('change',render); });
+  root.querySelectorAll('.hgb__chip').forEach(function(b){
+    b.addEventListener('click',function(){
+      var wrap=b.closest('.hgb__pick'); wrap.querySelectorAll('.hgb__chip').forEach(function(x){x.classList.remove('is-on');});
+      b.classList.add('is-on'); syncMain(b.dataset.name);
+    });
+  });
+  window.hgBundleItems=function(){
+    var a=picked(1), q=qty(), items=[];
+    if(q===2){ var b=picked(2)||a; if(a===b){ items.push({id:+a,quantity:2}); } else { items.push({id:+a,quantity:1},{id:+b,quantity:1}); } }
+    else items.push({id:+a,quantity:1});
+    return items;
+  };
+  document.getElementById('hgBundleCta').addEventListener('click',function(){
+    var btn=this; btn.disabled=true; var t=btn.innerHTML; btn.textContent='Please wait…';
+    fetch('{{ routes.cart_add_url }}.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:window.hgBundleItems()})})
+      .then(function(r){ if(!r.ok) throw 0; window.location.href='/checkout'; })
+      .catch(function(){ btn.disabled=false; btn.innerHTML=t; });
+  });
+  render();
+})();
+</script>
