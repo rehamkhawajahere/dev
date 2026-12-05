@@ -22,13 +22,13 @@
         "k0": {
           "type": "collage",
           "settings": {
-            "collection": "kids",
-            "mood": "kids",
+            "mood": "lux",
             "price_label": "Only",
-            "eyebrow": "New · Kids collection",
-            "heading": "Little bags, <em>big smiles</em>",
-            "text": "Beaded, glossy and charm-covered mini bags in candy colours — the cutest Eid & birthday gift.",
-            "button_label": "Shop kids bags"
+            "eyebrow": "New · Beauty essential",
+            "heading": "Smooth skin, <em>no pain</em>",
+            "text": "A lipstick-size 2-in-1 facial hair remover & eyebrow trimmer — USB rechargeable with LED light. Cash on Delivery all over Pakistan.",
+            "button_label": "Shop the hair remover",
+            "product": "facial-hair-remover"
           }
         }
       },
@@ -64,7 +64,7 @@
         "t3": {
           "type": "item",
           "settings": {
-            "text": "New: Kids bags in candy colours — Rs 1,199"
+            "text": "New: 2-in-1 Painless Facial Hair Remover — Rs 1,499"
           }
         },
         "t4": {
@@ -138,7 +138,8 @@
         "c2",
         "c3",
         "c4"
-      ]
+      ],
+      "disabled": true
     },
     "new": {
       "type": "featured-collection",
@@ -166,7 +167,8 @@
         "columns_mobile": "2",
         "padding_top": 72,
         "padding_bottom": 72
-      }
+      },
+      "disabled": true
     },
     "spot": {
       "type": "hg-split",
@@ -233,7 +235,8 @@
         "columns_mobile": "2",
         "padding_top": 72,
         "padding_bottom": 72
-      }
+      },
+      "disabled": true
     },
     "promise": {
       "type": "hg-promise",
@@ -310,13 +313,13 @@
         "d2": {
           "type": "tile",
           "settings": {
-            "mood": "kids",
-            "collection": "kids",
-            "eyebrow": "New for girls",
-            "heading": "Little <em>Glam</em> bags",
-            "text": "Candy-colour mini bags with charms & beads.",
+            "mood": "lux",
+            "eyebrow": "New",
+            "heading": "The <em>2-in-1</em> Hair Remover",
+            "text": "Painless face shaver + eyebrow trimmer. Lipstick-size.",
             "price_label": "Only",
-            "button_label": "Shop kids"
+            "button_label": "Shop now",
+            "product": "facial-hair-remover"
           }
         }
       },
@@ -367,7 +370,47 @@
         "heading": "Little <em>Glam</em>",
         "text": "Mini handbags and crossbody bags in candy colours — made for little hands and big smiles. Every kids bag just Rs 1,199.",
         "button_label": "Shop all kids bags"
-      }
+      },
+      "disabled": true
+    },
+    "spot2": {
+      "type": "hg-split",
+      "settings": {
+        "product": "facial-hair-remover",
+        "asset": "hg-feature-remover.jpg",
+        "asset2": "hg-feature-remover-2.jpg",
+        "tag": "New",
+        "eyebrow": "Beauty essential",
+        "heading": "Smooth skin, <em>anytime</em>",
+        "text": "A lipstick-size 2-in-1 tool: a gentle face shaver for fine facial hair and a precision head for shaping eyebrows. No threading, no waxing, no pain — just glide.",
+        "button_label": "Order now — COD",
+        "reverse": true
+      },
+      "blocks": {
+        "r1": {
+          "type": "point",
+          "settings": {
+            "text": "Face shaver + eyebrow trimmer in one"
+          }
+        },
+        "r2": {
+          "type": "point",
+          "settings": {
+            "text": "USB rechargeable with built-in LED light"
+          }
+        },
+        "r3": {
+          "type": "point",
+          "settings": {
+            "text": "Painless — glides gently over skin"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3"
+      ]
     }
   },
   "order": [
@@ -375,6 +418,7 @@
     "duo",
     "ticker",
     "spot",
+    "spot2",
     "kids",
     "cats",
     "new",

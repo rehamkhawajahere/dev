@@ -21,7 +21,7 @@
             {%- for m in imgs limit: 3 -%}
               <figure class="hg-collage__item hg-collage__item--{{ forloop.index }}">
                 {{ m | image_url: width: 1100 | image_tag: loading: 'eager', sizes: '(max-width: 749px) 70vw, 34vw', alt: cp.title }}
-                {%- if forloop.index == 1 -%}<figcaption>{{ cp.variants.first.title }}</figcaption>{%- endif -%}
+                {%- if forloop.index == 1 and cp.has_only_default_variant == false -%}<figcaption>{{ cp.variants.first.title }}</figcaption>{%- endif -%}
               </figure>
             {%- endfor -%}
             <div class="hg-collage__price"><small>Only</small>{{ cp.price | money_without_trailing_zeros }}<em>Cash on Delivery</em></div>
