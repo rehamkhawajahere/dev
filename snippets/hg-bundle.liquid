@@ -11,8 +11,8 @@
 <div class="hgb" id="hgBundle" data-one="{{ one }}" data-two="{{ two }}">
   <div class="hgb__head"><span></span><b>Choose your deal</b><span></span></div>
 
-  <label class="hgb__opt" data-qty="1">
-    <input type="radio" name="hgb-qty" value="1">
+  <label class="hgb__opt is-on" data-qty="1">
+    <input type="radio" name="hgb-qty" value="1" checked>
     <span class="hgb__radio"></span>
     <span class="hgb__main">
       <span class="hgb__title">Buy 1</span>
@@ -21,9 +21,9 @@
     <span class="hgb__price"><b>{{ one | money_without_trailing_zeros }}</b><small>FREE delivery</small></span>
   </label>
 
-  <label class="hgb__opt is-on" data-qty="2">
-    <span class="hgb__ribbon">Most popular</span>
-    <input type="radio" name="hgb-qty" value="2" checked>
+  <label class="hgb__opt" data-qty="2">
+    <span class="hgb__ribbon">Best value</span>
+    <input type="radio" name="hgb-qty" value="2">
     <span class="hgb__radio"></span>
     <span class="hgb__main">
       <span class="hgb__title">Buy 2 · Save {{ save | money_without_trailing_zeros }}</span>
@@ -55,7 +55,7 @@
   </div>
 
   <button type="button" class="hg-btn hg-btn--solid hgb__cta" id="hgBundleCta">
-    Order now — <span data-total>{{ two | money_without_trailing_zeros }}</span> · Cash on Delivery
+    Order now — <span data-total>{{ one | money_without_trailing_zeros }}</span> · Cash on Delivery
   </button>
   <p class="hgb__note">Discount applied automatically · No card needed · Pay the rider in cash</p>
 </div>
@@ -66,7 +66,7 @@
   var info=root.closest('.product__info-container')||document; info.classList&&info.classList.add('hgb-active');
   var one=+root.dataset.one, two=+root.dataset.two;
   function money(c){ return 'Rs ' + Math.round(c/100).toLocaleString('en-US'); }
-  function qty(){ var r=root.querySelector('input[name="hgb-qty"]:checked'); return r?+r.value:2; }
+  function qty(){ var r=root.querySelector('input[name="hgb-qty"]:checked'); return r?+r.value:1; }
   function picked(slot){ var b=root.querySelector('.hgb__pick[data-slot="'+slot+'"] .hgb__chip.is-on'); return b?b.dataset.id:null; }
   function syncMain(name){
     var inp=document.querySelector('variant-selects input[type="radio"][value="'+name.replace(/"/g,'\\"')+'"]');
