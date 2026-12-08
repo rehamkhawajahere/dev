@@ -143,14 +143,14 @@
           "type": "faq",
           "settings": {
             "q": "Do you offer Cash on Delivery?",
-            "a": "Yes! Cash on Delivery is available all over Pakistan. You pay the rider when your clutch arrives."
+            "a": "Yes! Cash on Delivery is available all over Pakistan. You pay the rider when your order arrives."
           }
         },
         "f2": {
           "type": "faq",
           "settings": {
             "q": "How much is delivery?",
-            "a": "Delivery is FREE on orders above Rs 1,199. Otherwise a flat Rs 250 applies."
+            "a": "Delivery is FREE on orders of Rs 1,999 or more (e.g. any 2 items). Otherwise a flat Rs 150 applies."
           }
         },
         "f3": {

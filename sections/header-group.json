@@ -17,7 +17,7 @@
         "a1": {
           "type": "announcement",
           "settings": {
-            "text": "✦ Free delivery on orders above Rs 1,199 ✦",
+            "text": "✦ Buy any 2 = FREE delivery ✦",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
             "link": ""
@@ -35,16 +35,16 @@
         "a0": {
           "type": "announcement",
           "settings": {
-            "text": "✦ Bestseller: Crystal Charm Clutch — Shop now ✦",
+            "text": "✦ New: Electric Pedicure Foot File — Smooth heels in minutes ✦",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
-            "link": "shopify://products/crystal-charm-clutch"
+            "link": "shopify://products/foot-file"
           }
         },
         "ak": {
           "type": "announcement",
           "settings": {
-            "text": "✦ New: 2-in-1 Painless Hair Remover — Now Rs 1,099 (was Rs 1,499) ✦",
+            "text": "✦ 2-in-1 Painless Hair Remover — Now Rs 1,099 ✦",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
             "link": "shopify://products/facial-hair-remover"

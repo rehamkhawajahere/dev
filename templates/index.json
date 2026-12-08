@@ -12,11 +12,13 @@
         "s0": {
           "type": "collage",
           "settings": {
-            "product": "crystal-charm-clutch",
-            "eyebrow": "Bestseller · Crystal Charm Clutch",
-            "heading": "Your evening, <em>sparkled</em>",
-            "text": "A shimmer envelope clutch with a crystal charm, gold-tone bar and chain strap — in Black, Maroon & Grey. Cash on Delivery all over Pakistan.",
-            "button_label": "Shop the clutch"
+            "mood": "lux",
+            "price_label": "Only",
+            "product": "foot-file",
+            "eyebrow": "New · Salon pedicure at home",
+            "heading": "Cracked heels? <em>Smooth</em> in minutes",
+            "text": "Rechargeable electric foot file with 2 roller heads — buffs away hard skin, calluses and cracked heels painlessly. Cash on Delivery all over Pakistan.",
+            "button_label": "Shop the foot file"
           }
         },
         "k0": {
@@ -52,7 +54,7 @@
         "t1": {
           "type": "item",
           "settings": {
-            "text": "Free delivery on orders above Rs 1,199"
+            "text": "Buy any 2 = FREE delivery"
           }
         },
         "t2": {
@@ -64,7 +66,7 @@
         "t3": {
           "type": "item",
           "settings": {
-            "text": "New: 2-in-1 Painless Facial Hair Remover — Now Rs 1,099 (was Rs 1,499)"
+            "text": "2-in-1 Painless Facial Hair Remover — Now Rs 1,099"
           }
         },
         "t4": {
@@ -76,7 +78,7 @@
         "t9": {
           "type": "item",
           "settings": {
-            "text": "Bestseller: Crystal Charm Clutch in Black, Maroon & Grey"
+            "text": "New: Electric Pedicure Foot File — Smooth heels in minutes"
           }
         }
       },
@@ -173,13 +175,13 @@
     "spot": {
       "type": "hg-split",
       "settings": {
-        "product": "crystal-charm-clutch",
-        "asset": "hg-feature-charm.jpg",
-        "asset2": "hg-feature-charm-maroon.jpg",
-        "tag": "Bestseller",
-        "eyebrow": "The Spotlight",
-        "heading": "The <em>Crystal Charm</em> Clutch",
-        "text": "A shimmering envelope clutch with a sparkling crystal charm, a polished gold-tone bar and an elegant gold-tone chain strap. Carry it in hand at a shaadi, or on your shoulder for a dinner out.",
+        "product": "foot-file",
+        "asset": "hg-feature-pedi.jpg",
+        "asset2": "hg-feature-pedi-2.jpg",
+        "tag": "New",
+        "eyebrow": "Salon pedicure at home",
+        "heading": "Goodbye <em>cracked</em> heels",
+        "text": "A rechargeable electric foot file that gently buffs away cracked heels, hard skin and calluses. Just glide the spinning roller — no blade, no scraping, no pain.",
         "button_label": "Order now — COD",
         "reverse": false
       },
@@ -187,19 +189,19 @@
         "b1": {
           "type": "point",
           "settings": {
-            "text": "Crystal-studded charm detail"
+            "text": "2 roller heads: coarse + fine"
           }
         },
         "b2": {
           "type": "point",
           "settings": {
-            "text": "Gold-tone chain strap included"
+            "text": "Dual speed with built-in LED light"
           }
         },
         "b3": {
           "type": "point",
           "settings": {
-            "text": "Available in Black, Maroon & Grey"
+            "text": "USB rechargeable — no batteries"
           }
         }
       },
@@ -258,7 +260,7 @@
           "settings": {
             "icon": "truck",
             "title": "Free delivery",
-            "text": "On orders above Rs 1,199. Rs 150 otherwise."
+            "text": "On orders of Rs 1,999+ (any 2 items). Rs 150 otherwise."
           }
         },
         "u3": {
@@ -302,10 +304,10 @@
           "type": "tile",
           "settings": {
             "mood": "lux",
-            "product": "crystal-charm-clutch",
-            "eyebrow": "Bestseller",
-            "heading": "The <em>Crystal Charm</em> Clutch",
-            "text": "Sparkling evening clutch in Black, Maroon & Grey.",
+            "product": "foot-file",
+            "eyebrow": "New",
+            "heading": "The <em>Electric</em> Foot File",
+            "text": "Soft, smooth heels at home. 2 rollers, USB rechargeable.",
             "price_label": "Only",
             "button_label": "Shop now"
           }
