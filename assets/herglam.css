@@ -509,3 +509,13 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 .jdgm-histogram__bar-content { background: var(--hg-wine) !important; }
 .jdgm-rev { border-top-color: var(--hg-sand) !important; }
 .jdgm-verified-badge, .jdgm-rev__buyer-badge { background: var(--hg-champagne) !important; color: var(--hg-wine) !important; }
+/* Judge.me revamped widget (jm-*) */
+.jdgm-review-widget, .jdgm-review-widget * , .jm-review-form, .jm-review-form * {
+  --jm-review-widget-button-color: var(--hg-wine) !important;
+  --jm-review-widget-button-text-color: #fff !important;
+  --jm-review-widget-form-button-color: var(--hg-wine) !important;
+  --jm-review-widget-star-and-histogram-color: #D9A21B !important;
+  --jm-review-widget-text-color: var(--hg-ink) !important;
+}
+.jdgm-review-widget .jm-button--primary { border-radius: 999px !important; padding-left: 28px !important; padding-right: 28px !important; letter-spacing: .04em; }
+.jdgm-review-widget .jm-review-widget-minimal-header__title { font-family: var(--hg-serif) !important; font-size: 2.6rem !important; color: var(--hg-ink) !important; }
