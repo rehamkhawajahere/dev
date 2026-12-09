@@ -106,6 +106,9 @@
                         {{ product.title | escape }}
                       </h2>
                     </a>
+                    <a href="#judgeme_product_reviews" class="hg-stars-link">
+                      <div class="jdgm-widget jdgm-preview-badge" data-id="{{ product.id }}" data-template="product" data-auto-install="false">{{ product.metafields.judgeme.badge }}</div>
+                    </a>
                   </div>
                 {%- when 'price' -%}
                   <div id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
@@ -137,6 +140,7 @@
                       {%- endif -%}
                     </div>
                   {%- endif -%}
+                  {% render 'hg-tester-feedback', product: product %}
                   <div {{ block.shopify_attributes }}>
                     {%- assign product_form_installment_id = 'product-form-installment-' | append: section.id -%}
                     {%- form 'product', product, id: product_form_installment_id, class: 'installment caption-large' -%}
