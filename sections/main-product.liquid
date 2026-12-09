@@ -161,7 +161,8 @@
   <div class="hg-testers">
     <p class="hg-testers__title">What our testers told us</p>
     <ul class="hg-testers__list">
-      {%- for p in points | split: '|' -%}
+      {%- assign point_list = points | split: '|' -%}
+      {%- for p in point_list -%}
         <li><span aria-hidden="true">✓</span> {{ p }}</li>
       {%- endfor -%}
     </ul>
