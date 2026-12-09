@@ -499,13 +499,13 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 /* ---- Judge.me reviews in HerGlam style ---- */
 .jdgm-widget, .jdgm-rev-widg { font-family: inherit; }
 .jdgm-rev-widg { max-width: 1100px; margin: 0 auto; padding: 24px 16px 8px; }
-.jdgm-rev-widg__title { font-family: 'Playfair Display', Georgia, serif !important; font-size: 28px !important; color: #3a1424 !important; text-align: center; }
+.jdgm-rev-widg__title { font-family: var(--hg-serif) !important; font-size: 28px !important; color: var(--hg-ink) !important; text-align: center; }
 .jdgm-star, .jdgm-star.jdgm--on, .jdgm-star.jdgm--half, .jdgm-prev-badge__stars .jdgm-star { color: #e0a526 !important; }
 .jdgm-write-rev-link, .jdgm-ask-question-btn, .jdgm-submit-rev, .jdgm-btn, .jdgm-btn--solid {
-  background: #7A1F3D !important; border-color: #7A1F3D !important; color: #fff !important;
+  background: var(--hg-wine) !important; border-color: var(--hg-wine) !important; color: #fff !important;
   border-radius: 999px !important; padding: 10px 26px !important; letter-spacing: .04em; }
-.jdgm-write-rev-link:hover, .jdgm-btn--solid:hover { background: #5e1730 !important; }
-.jdgm-rev__author, .jdgm-rev__title { color: #3a1424 !important; }
-.jdgm-histogram__bar-content { background: #7A1F3D !important; }
-.jdgm-rev { border-top-color: #f0dde4 !important; }
-.jdgm-verified-badge, .jdgm-rev__buyer-badge { background: #FBE9F0 !important; color: #7A1F3D !important; }
+.jdgm-write-rev-link:hover, .jdgm-btn--solid:hover { background: var(--hg-wine-2) !important; }
+.jdgm-rev__author, .jdgm-rev__title { color: var(--hg-ink) !important; }
+.jdgm-histogram__bar-content { background: var(--hg-wine) !important; }
+.jdgm-rev { border-top-color: var(--hg-sand) !important; }
+.jdgm-verified-badge, .jdgm-rev__buyer-badge { background: var(--hg-champagne) !important; color: var(--hg-wine) !important; }
