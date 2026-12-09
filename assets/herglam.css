@@ -524,10 +524,3 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 .hg-stars-link .jdgm-prev-badge { display: inline-flex !important; align-items: center; gap: .6rem; }
 .hg-stars-link .jdgm-star { color: #D9A21B !important; font-size: 1.6rem; }
 .hg-stars-link .jdgm-prev-badge__text { color: var(--hg-muted); font-size: 1.3rem; }
-/* tester feedback box */
-.hg-testers { margin: 1.6rem 0 1.2rem; padding: 1.4rem 1.6rem; border: 1px solid var(--hg-sand); border-radius: 14px; background: #fffaf5; }
-.hg-testers__title { margin: 0 0 .6rem; font-family: var(--hg-serif); font-size: 1.7rem; color: var(--hg-ink); }
-.hg-testers__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
-.hg-testers__list li { font-size: 1.4rem; color: var(--hg-ink); }
-.hg-testers__list li span { color: var(--hg-wine); font-weight: 700; margin-right: .4rem; }
-.hg-testers__note { margin: .8rem 0 0; font-size: 1.1rem; color: var(--hg-muted); }

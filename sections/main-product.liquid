@@ -140,35 +140,6 @@
                       {%- endif -%}
                     </div>
                   {%- endif -%}
-                  {%- liquid
-  assign points = ''
-  case product.handle
-    when 'foot-file'
-      assign points = 'Bohat acha kaam karta hai|Ghar par use karne ke liye bohat convenient|Use karna simple hai'
-    when 'facial-hair-remover'
-      assign points = 'Use karna easy aur kaafi handy|Chota hai, carry karna easy|Packaging neat thi'
-    when 'mens-trimmer'
-      assign points = 'Quality achi, theek kaam karta hai|Price ke hisaab se achi deal|Bilkul wohi jo chahiye tha'
-    when 'kemei-3-in-1-electric-shaver-km-519a-shaver-trimmer-nose-trimmer'
-      assign points = 'Price ke hisaab se worth it|Quality se kaafi satisfied|Recommend karne wala product'
-    when 'daling-3-in-1-mens-grooming-kit-dl-9218-shaver-trimmer-nose-trimmer'
-      assign points = 'Bohat useful, handle karna easy|Daily use ke liye acha|Price ke hisaab se quality achi'
-    when 'crystal-charm-clutch'
-      assign points = 'Design bohat khoobsurat|Pictures se bhi zyada pyara|Finishing aur look bohat pasand aaye'
-  endcase
--%}
-{%- if points != '' -%}
-  <div class="hg-testers">
-    <p class="hg-testers__title">What our testers told us</p>
-    <ul class="hg-testers__list">
-      {%- assign point_list = points | split: '|' -%}
-      {%- for p in point_list -%}
-        <li><span aria-hidden="true">✓</span> {{ p }}</li>
-      {%- endfor -%}
-    </ul>
-    <p class="hg-testers__note">Summary by HerGlam of feedback from people who tried it before launch — not customer reviews.</p>
-  </div>
-{%- endif -%}
                   <div {{ block.shopify_attributes }}>
                     {%- assign product_form_installment_id = 'product-form-installment-' | append: section.id -%}
                     {%- form 'product', product, id: product_form_installment_id, class: 'installment caption-large' -%}
