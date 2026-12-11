@@ -565,3 +565,12 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
   .hg-bump__burst{width:7.6rem;height:7.6rem;font-size:1.6rem}
   .hg-bump__name{font-size:1.9rem}
 }
+
+/* Bundle cross-sell box on product pages */
+.hg-kitbox{display:flex;align-items:center;gap:1.4rem;margin:1.6rem 0 .4rem;padding:1.2rem 1.4rem;border:2px dashed #D7141A;border-radius:14px;background:#FFF6E0;text-decoration:none;color:#2B1D1A;transition:transform .2s}
+.hg-kitbox:hover{transform:translateY(-2px)}
+.hg-kitbox__img{width:6.4rem;height:6.4rem;border-radius:10px;object-fit:cover;flex:none}
+.hg-kitbox__body{display:flex;flex-direction:column;gap:.2rem;font-size:1.35rem;line-height:1.35;flex:1}
+.hg-kitbox__body strong{font-size:1.6rem;color:#A50E13}
+.hg-kitbox__tag{font-size:1.05rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D7141A}
+.hg-kitbox__go{font-size:2.2rem;font-weight:900;color:#D7141A}
