@@ -17,16 +17,16 @@
         "a1": {
           "type": "announcement",
           "settings": {
-            "text": "✦ Buy any 2 = FREE delivery ✦",
+            "text": "Vintage Dragon Trimmer — Rs 1,099",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
-            "link": ""
+            "link": "shopify://products/mens-trimmer"
           }
         },
         "a2": {
           "type": "announcement",
           "settings": {
-            "text": "✦ Cash on Delivery all over Pakistan ✦",
+            "text": "Cash on Delivery all over Pakistan · Sale 31 December tak",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
             "link": ""
@@ -35,19 +35,19 @@
         "a0": {
           "type": "announcement",
           "settings": {
-            "text": "✦ New: Electric Pedicure Foot File — Smooth heels in minutes ✦",
+            "text": "🔥 SALE SALE SALE — Shaadi Season Bumper Sale 🔥",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
-            "link": "shopify://products/foot-file"
+            "link": "shopify://products/shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file"
           }
         },
         "ak": {
           "type": "announcement",
           "settings": {
-            "text": "✦ 2-in-1 Painless Hair Remover — Now Rs 1,099 ✦",
+            "text": "Shaadi Glow Kit sirf Rs 2,299 — FREE delivery",
             "text_alignment": "center",
             "color_scheme": "scheme-4",
-            "link": "shopify://products/facial-hair-remover"
+            "link": "shopify://products/shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file"
           }
         }
       },

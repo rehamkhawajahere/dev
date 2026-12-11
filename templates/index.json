@@ -14,11 +14,11 @@
           "settings": {
             "mood": "lux",
             "price_label": "Only",
-            "product": "foot-file",
-            "eyebrow": "New · Salon pedicure at home",
-            "heading": "Cracked heels? <em>Smooth</em> in minutes",
-            "text": "Rechargeable electric foot file with 2 roller heads — buffs away hard skin, calluses and cracked heels painlessly. Cash on Delivery all over Pakistan.",
-            "button_label": "Shop the foot file"
+            "product": "shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file",
+            "eyebrow": "Shaadi Season · Bumper Sale",
+            "heading": "Shaadi Glow <em>Kit</em>",
+            "text": "2-in-1 Hair Remover + Electric Foot File — brows, face aur heels ready. FREE delivery.",
+            "button_label": "Shop the kit"
           }
         },
         "k0": {
@@ -26,18 +26,19 @@
           "settings": {
             "mood": "lux",
             "price_label": "Only",
-            "eyebrow": "New · Beauty essential",
-            "heading": "Smooth skin, <em>no pain</em>",
-            "text": "A lipstick-size 2-in-1 facial hair remover & eyebrow trimmer — USB rechargeable with LED light. Cash on Delivery all over Pakistan.",
-            "button_label": "Shop the hair remover",
-            "product": "facial-hair-remover"
+            "eyebrow": "For Him",
+            "heading": "Vintage <em>Dragon</em> Trimmer",
+            "text": "T-blade trimmer for beard, hair and line-ups. USB rechargeable.",
+            "button_label": "Shop the trimmer",
+            "product": "mens-trimmer"
           }
         }
       },
       "block_order": [
         "s0",
         "k0"
-      ]
+      ],
+      "disabled": true
     },
     "ticker": {
       "type": "hg-marquee",
@@ -48,37 +49,37 @@
         "t0": {
           "type": "item",
           "settings": {
-            "text": "Cash on Delivery all over Pakistan"
+            "text": "Shaadi Glow Kit — Rs 2,299, FREE delivery"
           }
         },
         "t1": {
           "type": "item",
           "settings": {
-            "text": "Buy any 2 = FREE delivery"
+            "text": "Vintage Dragon Trimmer — Rs 1,099"
           }
         },
         "t2": {
           "type": "item",
           "settings": {
-            "text": "Delivered in 3–5 working days"
+            "text": "Cash on Delivery all over Pakistan"
           }
         },
         "t3": {
           "type": "item",
           "settings": {
-            "text": "2-in-1 Painless Facial Hair Remover — Now Rs 1,099"
+            "text": "2 lein, delivery FREE"
           }
         },
         "t4": {
           "type": "item",
           "settings": {
-            "text": "Follow us @herglam15"
+            "text": "Sale 31 December tak"
           }
         },
         "t9": {
           "type": "item",
           "settings": {
-            "text": "New: Electric Pedicure Foot File — Smooth heels in minutes"
+            "text": "SALE SALE SALE — Shaadi Season Bumper Sale"
           }
         }
       },
@@ -304,10 +305,10 @@
           "type": "tile",
           "settings": {
             "mood": "lux",
-            "product": "foot-file",
-            "eyebrow": "New",
-            "heading": "The <em>Electric</em> Foot File",
-            "text": "Soft, smooth heels at home. 2 rollers, USB rechargeable.",
+            "product": "shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file",
+            "eyebrow": "Bumper Sale",
+            "heading": "Shaadi <em>Glow</em> Kit",
+            "text": "Hair remover + foot file. FREE delivery.",
             "price_label": "Only",
             "button_label": "Shop now"
           }
@@ -316,12 +317,12 @@
           "type": "tile",
           "settings": {
             "mood": "lux",
-            "eyebrow": "New",
-            "heading": "The <em>2-in-1</em> Hair Remover",
-            "text": "Painless face shaver + eyebrow trimmer. Lipstick-size.",
+            "eyebrow": "For Him",
+            "heading": "Vintage <em>Dragon</em> Trimmer",
+            "text": "T-blade beard & hair trimmer. USB rechargeable.",
             "price_label": "Only",
             "button_label": "Shop now",
-            "product": "facial-hair-remover"
+            "product": "mens-trimmer"
           }
         }
       },
@@ -413,14 +414,51 @@
         "r2",
         "r3"
       ]
+    },
+    "bumper": {
+      "type": "hg-bumper",
+      "settings": {
+        "strip_word": "BUMPER SALE",
+        "ribbon": "Shaadi Season",
+        "big_line": "Bumper Sale",
+        "sub": "Cash on Delivery · All Pakistan · Sale 31 December tak",
+        "footnote": "Order confirmation WhatsApp par · 3–5 din mein delivery"
+      },
+      "blocks": {
+        "b1": {
+          "type": "offer",
+          "settings": {
+            "product": "shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file",
+            "tag": "Shaadi Glow Kit",
+            "title": "Hair Remover + Foot File",
+            "text": "Brows, face aur heels — sab ready. Dono devices ek saath.",
+            "button_label": "Abhi order karein"
+          }
+        },
+        "b2": {
+          "type": "offer",
+          "settings": {
+            "product": "mens-trimmer",
+            "tag": "For Him",
+            "title": "Vintage Dragon T-Blade Trimmer",
+            "text": "Beard, hair aur line-up — USB rechargeable, metal body.",
+            "button_label": "Abhi order karein"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2"
+      ]
     }
   },
   "order": [
-    "hero",
-    "duo",
+    "bumper",
     "ticker",
-    "spot",
+    "duo",
     "spot2",
+    "spot",
+    "hero",
     "kids",
     "cats",
     "new",

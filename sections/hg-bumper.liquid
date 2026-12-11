@@ -1,0 +1,68 @@
+{%- comment -%} Loud Pakistani-style bumper sale banner with offer cards {%- endcomment -%}
+<section class="hg-bump">
+  <div class="hg-bump__strip" aria-hidden="true">
+    <div class="hg-bump__strip-track">
+      {%- for i in (1..2) -%}
+        {%- for j in (1..6) -%}<span>SALE</span><b>★</b><span>SALE</span><b>★</b><span>{{ section.settings.strip_word }}</span><b>★</b>{%- endfor -%}
+      {%- endfor -%}
+    </div>
+  </div>
+  <div class="hg-bump__inner page-width">
+    <div class="hg-bump__head">
+      <span class="hg-bump__ribbon">{{ section.settings.ribbon }}</span>
+      <h2 class="hg-bump__title"><span>Sale</span> <span>Sale</span> <span>Sale</span></h2>
+      <div class="hg-bump__bumper"><span>{{ section.settings.big_line }}</span></div>
+      <p class="hg-bump__sub">{{ section.settings.sub }}</p>
+    </div>
+    <div class="hg-bump__cards">
+      {%- for b in section.blocks -%}
+        {%- assign p = b.settings.product -%}
+        {%- if p != blank -%}
+          {%- assign save = p.compare_at_price | minus: p.price -%}
+          <a class="hg-bump__card" href="{{ p.url }}" {{ b.shopify_attributes }}>
+            {%- if save > 0 -%}<span class="hg-bump__burst"><small>Save</small>{{ save | money_without_trailing_zeros }}</span>{%- endif -%}
+            <div class="hg-bump__img">{{ p.featured_image | image_url: width: 900 | image_tag: loading: 'eager', sizes: '(max-width: 749px) 90vw, 40vw', alt: p.title }}</div>
+            <div class="hg-bump__body">
+              <span class="hg-bump__tag">{{ b.settings.tag }}</span>
+              <h3 class="hg-bump__name">{{ b.settings.title | default: p.title }}</h3>
+              <p class="hg-bump__desc">{{ b.settings.text }}</p>
+              <p class="hg-bump__price">
+                {%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money_without_trailing_zeros }}</s>{%- endif -%}
+                <strong>{{ p.price | money_without_trailing_zeros }}</strong>
+              </p>
+              <p class="hg-bump__ship">{%- if p.price >= 199900 -%}🚚 FREE delivery{%- else -%}+ Rs 150 delivery · 2 lein, delivery FREE{%- endif -%} · Cash on Delivery</p>
+              <span class="hg-bump__btn">{{ b.settings.button_label }} →</span>
+            </div>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- if section.settings.footnote != blank -%}<p class="hg-bump__foot">{{ section.settings.footnote }}</p>{%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "HerGlam bumper sale",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 3,
+  "settings": [
+    { "type": "text", "id": "strip_word", "label": "Strip word", "default": "BUMPER SALE" },
+    { "type": "text", "id": "ribbon", "label": "Ribbon", "default": "Shaadi Season" },
+    { "type": "text", "id": "big_line", "label": "Big line", "default": "Bumper Sale" },
+    { "type": "text", "id": "sub", "label": "Sub line", "default": "Cash on Delivery · All Pakistan" },
+    { "type": "text", "id": "footnote", "label": "Footnote" }
+  ],
+  "blocks": [{
+    "type": "offer", "name": "Offer",
+    "settings": [
+      { "type": "product", "id": "product", "label": "Product" },
+      { "type": "text", "id": "tag", "label": "Tag", "default": "Best deal" },
+      { "type": "text", "id": "title", "label": "Title (optional)" },
+      { "type": "text", "id": "text", "label": "Text" },
+      { "type": "text", "id": "button_label", "label": "Button", "default": "Abhi order karein" }
+    ]
+  }],
+  "presets": [{ "name": "HerGlam bumper sale", "blocks": [{ "type": "offer" }, { "type": "offer" }] }]
+}
+{% endschema %}
