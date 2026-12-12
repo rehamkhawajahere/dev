@@ -574,15 +574,3 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 .hg-kitbox__body strong{font-size:1.6rem;color:#A50E13}
 .hg-kitbox__tag{font-size:1.05rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D7141A}
 .hg-kitbox__go{font-size:2.2rem;font-weight:900;color:#D7141A}
-
-/* Free-delivery countdown (product pages) */
-.hg-cd{margin:14px 0 6px;border-radius:14px;background:linear-gradient(135deg,#c8141e,#e8321c);color:#fff;padding:12px 14px;text-align:center;box-shadow:0 6px 18px rgba(200,20,30,.25);animation:hgcdPulse 2.4s ease-in-out infinite}
-.hg-cd__top{font-size:15px;letter-spacing:.02em}
-.hg-cd__top b{color:#ffe63c}
-.hg-cd__clock{display:flex;justify-content:center;gap:8px;margin:8px 0 6px}
-.hg-cd__clock span{background:#fff;color:#c8141e;border-radius:10px;min-width:58px;padding:6px 4px;display:flex;flex-direction:column;line-height:1}
-.hg-cd__clock b{font-size:24px;font-weight:800}
-.hg-cd__clock small{font-size:11px;color:#6b1a1a;margin-top:3px}
-.hg-cd__foot{font-size:13px;opacity:.95}
-@keyframes hgcdPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.015)}}
-@media (prefers-reduced-motion:reduce){.hg-cd{animation:none}}
