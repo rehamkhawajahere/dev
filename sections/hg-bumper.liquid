@@ -30,7 +30,7 @@
                 {%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money_without_trailing_zeros }}</s>{%- endif -%}
                 <strong>{{ p.price | money_without_trailing_zeros }}</strong>
               </p>
-              <p class="hg-bump__ship">{%- if p.price >= 199900 -%}🚚 FREE delivery{%- else -%}+ Rs 150 delivery · 2 lein, delivery FREE{%- endif -%} · Cash on Delivery</p>
+              <p class="hg-bump__ship">{%- if p.price >= 99900 -%}🚚 FREE delivery{%- else -%}FREE delivery on Rs 999+{%- endif -%} · Cash on Delivery</p>
               <span class="hg-bump__btn">{{ b.settings.button_label }} →</span>
             </div>
           </a>

@@ -67,7 +67,7 @@
         "t3": {
           "type": "item",
           "settings": {
-            "text": "2 lein, delivery FREE"
+            "text": "FREE delivery on Rs 999+"
           }
         },
         "t4": {
@@ -261,7 +261,7 @@
           "settings": {
             "icon": "truck",
             "title": "Free delivery",
-            "text": "On orders of Rs 1,999+ (any 2 items). Rs 150 otherwise."
+            "text": "On all orders of Rs 999 or more."
           }
         },
         "u3": {
