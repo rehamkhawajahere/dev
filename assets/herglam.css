@@ -579,3 +579,4 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 .hg-badges{display:flex;flex-wrap:wrap;gap:.8rem;margin:.6rem 0 1.2rem}
 .hg-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.6rem 1.2rem;border-radius:99px;background:var(--hg-wine);color:#fff;font-size:1.3rem;font-weight:600;letter-spacing:.02em}
 .hg-badge svg{width:1.7rem;height:1.7rem}
+.hg-badge--gold{background:#c9a35a;color:#2b1418}
