@@ -574,3 +574,8 @@ body:has(.hg-sticky.is-on) .hg-wa{bottom:10rem}
 .hg-kitbox__body strong{font-size:1.6rem;color:#A50E13}
 .hg-kitbox__tag{font-size:1.05rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#D7141A}
 .hg-kitbox__go{font-size:2.2rem;font-weight:900;color:#D7141A}
+
+/* ---------------- Trimmer badges ---------------- */
+.hg-badges{display:flex;flex-wrap:wrap;gap:.8rem;margin:.6rem 0 1.2rem}
+.hg-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.6rem 1.2rem;border-radius:99px;background:var(--hg-wine);color:#fff;font-size:1.3rem;font-weight:600;letter-spacing:.02em}
+.hg-badge svg{width:1.7rem;height:1.7rem}
