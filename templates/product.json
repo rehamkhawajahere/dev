@@ -30,7 +30,7 @@
         "hg_offer": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{%- if product.handle == 'crystal-charm-clutch' -%}{% render 'hg-bundle', product: product %}{%- endif -%}{%- if product.handle contains 'dragon' or product.handle == 'mens-trimmer' -%}{% render 'hg-badges' %}{%- endif -%}"
+            "custom_liquid": "{%- if product.handle == 'crystal-charm-clutch' -%}{% render 'hg-bundle', product: product %}{%- endif -%}{%- if product.handle contains 'dragon' or product.handle == 'mens-trimmer' or product.handle contains 'nebulizer' -%}{% render 'hg-badges' %}{%- endif -%}"
           }
         },
         "variant_picker": {
