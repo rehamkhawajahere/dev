@@ -305,18 +305,6 @@
           "type": "tile",
           "settings": {
             "mood": "lux",
-            "product": "facial-hair-remover",
-            "eyebrow": "Bumper Sale",
-            "heading": "Painless <em>Eyebrow</em> Trimmer",
-            "text": "2-in-1 hair remover for brows & face. FREE delivery.",
-            "price_label": "Only",
-            "button_label": "Shop now"
-          }
-        },
-        "d2": {
-          "type": "tile",
-          "settings": {
-            "mood": "lux",
             "eyebrow": "For Him",
             "heading": "Vintage <em>Dragon</em> Trimmer",
             "text": "T-blade beard & hair trimmer. USB rechargeable.",
@@ -324,11 +312,23 @@
             "button_label": "Shop now",
             "product": "mens-trimmer"
           }
+        },
+        "d2": {
+          "type": "tile",
+          "settings": {
+            "mood": "lux",
+            "product": "facial-hair-remover",
+            "eyebrow": "Bumper Sale",
+            "heading": "Painless <em>Eyebrow</em> Trimmer",
+            "text": "2-in-1 hair remover for brows & face. FREE delivery.",
+            "price_label": "Only",
+            "button_label": "Shop now"
+          }
         }
       },
       "block_order": [
-        "d2",
-        "d1"
+        "d1",
+        "d2"
       ],
       "settings": {}
     },
@@ -428,27 +428,27 @@
         "b1": {
           "type": "offer",
           "settings": {
-            "product": "facial-hair-remover",
-            "tag": "For Her",
-            "title": "2-in-1 Painless Eyebrow Trimmer & Hair Remover",
-            "text": "Brows, upper lip aur face — bina dard ke, ghar par.",
-            "button_label": "Abhi order karein"
-          }
-        },
-        "b2": {
-          "type": "offer",
-          "settings": {
             "product": "mens-trimmer",
             "tag": "For Him",
             "title": "Vintage Dragon T-Blade Trimmer",
             "text": "Beard, hair aur line-up — USB rechargeable, metal body.",
             "button_label": "Abhi order karein"
           }
+        },
+        "b2": {
+          "type": "offer",
+          "settings": {
+            "product": "facial-hair-remover",
+            "tag": "For Her",
+            "title": "2-in-1 Painless Eyebrow Trimmer & Hair Remover",
+            "text": "Brows, upper lip aur face — bina dard ke, ghar par.",
+            "button_label": "Abhi order karein"
+          }
         }
       },
       "block_order": [
-        "b2",
-        "b1"
+        "b1",
+        "b2"
       ]
     }
   },
