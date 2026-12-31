@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
@@ -73,7 +82,7 @@
         "t4": {
           "type": "item",
           "settings": {
-            "text": "Sale 31 December tak"
+            "text": "Sale ab January tak"
           }
         },
         "t9": {
@@ -421,7 +430,7 @@
         "strip_word": "BUMPER SALE",
         "ribbon": "Shaadi Season",
         "big_line": "Bumper Sale",
-        "sub": "Cash on Delivery · All Pakistan · Sale 31 December tak",
+        "sub": "Cash on Delivery · All Pakistan · Sale ab January tak",
         "footnote": "3–4 din mein delivery · All Pakistan"
       },
       "blocks": {
