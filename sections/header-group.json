@@ -17,29 +17,29 @@
         "a1": {
           "type": "announcement",
           "settings": {
-            "text": "Vintage Dragon Trimmer — Rs 1,099, FREE delivery",
+            "text": "Free Delivery · مفت ڈیلیوری",
             "link": "shopify://products/mens-trimmer"
           }
         },
         "a2": {
           "type": "announcement",
           "settings": {
-            "text": "Cash on Delivery all over Pakistan · Sale ab January tak",
+            "text": "Cash on Delivery · پارسل ملنے پر پیسے دیں",
             "link": ""
           }
         },
         "a0": {
           "type": "announcement",
           "settings": {
-            "text": "🔥 SALE SALE SALE — Shaadi Season Bumper Sale 🔥",
-            "link": "shopify://products/shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file"
+            "text": "🎉 New Year Sale — نئے سال کی سیل 🎉",
+            "link": "shopify://products/mens-trimmer"
           }
         },
         "ak": {
           "type": "announcement",
           "settings": {
-            "text": "Shaadi Glow Kit sirf Rs 2,299 — FREE delivery",
-            "link": "shopify://products/shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file"
+            "text": "Vintage Dragon Trimmer — Rs 1,099 · صرف 1,099 روپے",
+            "link": "shopify://products/mens-trimmer"
           }
         }
       },
