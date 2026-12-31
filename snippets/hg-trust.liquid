@@ -1,6 +1,17 @@
-<div class="hg-trust" dir="rtl" lang="ur">
-  <div class="hg-trust__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></svg><span><b>کیش آن ڈیلیوری</b> — پیسے پارسل ملنے پر دیں</span></div>
-  <div class="hg-trust__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg><span><b>مفت ڈیلیوری</b></span></div>
-  <div class="hg-trust__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>2 سے 4 دن</b> میں ڈیلیوری</span></div>
-  {%- if product.handle contains 'dragon' or product.handle == 'mens-trimmer' -%}<div class="hg-trust__row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M8 12l3 3 5-6"/></svg><span><b>پارسل پہلے کھولیں</b>، پھر پیسے دیں</span></div>{%- endif -%}
+<div class="hg-tcards" dir="rtl" lang="ur">
+  <style>
+    .hg-tcards{display:flex;flex-direction:column;gap:10px;margin:16px 0}
+    .hg-tcards .hg-tc{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;border:1px solid rgba(0,0,0,.06)}
+    .hg-tcards .hg-tc--g{background:#EAF6F1}
+    .hg-tcards .hg-tc--y{background:#FFF6DF}
+    .hg-tcards .hg-tc--p{background:#FDECEE}
+    .hg-tcards .hg-ti{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+    .hg-tcards .hg-tt{font-weight:700;font-size:16px;line-height:1.6;color:#1f1f1f}
+    .hg-tcards .hg-ts{font-size:13px;line-height:1.6;color:#555}
+  </style>
+  <div class="hg-tc hg-tc--g"><span class="hg-ti">✔️</span><span><span class="hg-tt">کیش آن ڈیلیوری</span><br><span class="hg-ts">پارسل ملنے پر پیسے دیں</span></span></div>
+  <div class="hg-tc hg-tc--y"><span class="hg-ti">🚚</span><span><span class="hg-tt">مفت ڈیلیوری — 2 سے 4 دن</span><br><span class="hg-ts">پورے پاکستان میں</span></span></div>
+  {%- if product.handle contains 'dragon' or product.handle == 'mens-trimmer' -%}
+  <div class="hg-tc hg-tc--p"><span class="hg-ti">📦</span><span><span class="hg-tt">پارسل پہلے کھولیں</span><br><span class="hg-ts">چیک کریں، پھر پیسے دیں</span></span></div>
+  {%- endif -%}
 </div>
