@@ -1,34 +1,30 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.header.name",
   "type": "header",
   "sections": {
     "announcement-bar": {
       "type": "announcement-bar",
-      "settings": {
-        "color_scheme": "scheme-4",
-        "show_line_separator": false,
-        "show_social": false,
-        "auto_rotate": true,
-        "change_slides_speed": 4,
-        "enable_country_selector": false,
-        "enable_language_selector": false
-      },
       "blocks": {
         "a1": {
           "type": "announcement",
           "settings": {
             "text": "Vintage Dragon Trimmer — Rs 1,099, FREE delivery",
-            "text_alignment": "center",
-            "color_scheme": "scheme-4",
             "link": "shopify://products/mens-trimmer"
           }
         },
         "a2": {
           "type": "announcement",
           "settings": {
-            "text": "Cash on Delivery all over Pakistan · Sale 31 December tak",
-            "text_alignment": "center",
-            "color_scheme": "scheme-4",
+            "text": "Cash on Delivery all over Pakistan · Sale ab January tak",
             "link": ""
           }
         },
@@ -36,8 +32,6 @@
           "type": "announcement",
           "settings": {
             "text": "🔥 SALE SALE SALE — Shaadi Season Bumper Sale 🔥",
-            "text_alignment": "center",
-            "color_scheme": "scheme-4",
             "link": "shopify://products/shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file"
           }
         },
@@ -45,8 +39,6 @@
           "type": "announcement",
           "settings": {
             "text": "Shaadi Glow Kit sirf Rs 2,299 — FREE delivery",
-            "text_alignment": "center",
-            "color_scheme": "scheme-4",
             "link": "shopify://products/shaadi-glow-kit-2-in-1-hair-remover-electric-foot-file"
           }
         }
@@ -56,21 +48,30 @@
         "ak",
         "a1",
         "a2"
-      ]
+      ],
+      "settings": {
+        "auto_rotate": true,
+        "change_slides_speed": 4,
+        "color_scheme": "scheme-4",
+        "show_line_separator": false,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
     },
     "header": {
       "type": "header",
       "settings": {
-        "color_scheme": "scheme-1",
-        "menu_color_scheme": "scheme-1",
         "logo_position": "middle-center",
+        "mobile_logo_position": "center",
         "menu": "main-menu",
         "menu_type_desktop": "dropdown",
         "sticky_header_type": "always",
         "show_line_separator": false,
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-1",
         "enable_country_selector": false,
         "enable_language_selector": false,
-        "mobile_logo_position": "center",
         "margin_bottom": 0,
         "padding_top": 20,
         "padding_bottom": 20
