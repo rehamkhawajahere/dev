@@ -70,13 +70,13 @@
         "t2": {
           "type": "item",
           "settings": {
-            "text": "Cash on Delivery all over Pakistan"
+            "text": "Cash on Delivery · پارسل ملنے پر پیسے دیں"
           }
         },
         "t3": {
           "type": "item",
           "settings": {
-            "text": "FREE delivery on Rs 999+"
+            "text": "Free Delivery · مفت ڈیلیوری"
           }
         },
         "t4": {
@@ -88,7 +88,7 @@
         "t9": {
           "type": "item",
           "settings": {
-            "text": "SALE SALE SALE — Shaadi Season Bumper Sale"
+            "text": "New Year Sale — نئے سال کی سیل"
           }
         }
       },
